@@ -2152,3 +2152,51 @@ msgstr "Dettare in silenzio ora annuncia \"Nessun audio rilevato.\" e non inseri
 #: globalPlugins/accesscription/plugin.py (1.6.0)
 msgid "Descrever a tela, uma janela ou o foco funciona com a cortina de tela do NVDA ligada: ela é desligada só para a captura e religada imediatamente depois, exatamente como estava, temporária ou permanente, sem configuração para mexer. Se não der para desligar a cortina com segurança, o AccessCription avisa em vez de descrever uma tela preta."
 msgstr "Descrivere lo schermo, una finestra o il focus funziona con la tenda dello schermo di NVDA attiva: viene sollevata solo per la cattura e ripristinata subito dopo, esattamente com'era, temporanea o permanente, senza impostazioni da cambiare. Se la tenda non può essere sollevata in sicurezza, AccessCription avvisa invece di descrivere uno schermo nero."
+
+msgid "A ajuda já está aberta."
+msgstr "La guida è già aperta."
+
+msgid "Não foi possível abrir a ajuda. Veja o log do NVDA."
+msgstr "Impossibile aprire la guida. Vedi il registro di NVDA."
+
+msgid "O histórico está desligado. Para ligar, abra as configurações do AccessCription, grupo Sistema, e marque Salvar histórico neste computador."
+msgstr "La cronologia è disattivata. Per attivarla, apri le impostazioni di AccessCription, gruppo Sistema, e seleziona Salva la cronologia su questo computer."
+
+msgid "O histórico já está aberto."
+msgstr "La cronologia è già aperta."
+
+msgid "Não foi possível abrir o histórico. Veja o log do NVDA."
+msgstr "Impossibile aprire la cronologia. Vedi il registro di NVDA."
+
+msgid "Salvar histórico neste computador"
+msgstr "Salva la cronologia su questo computer"
+
+msgid "Corrigidos os atalhos de ajuda e de histórico: a ajuda não congela mais o NVDA ao abrir, e o histórico volta a responder. Se o histórico estiver desligado numa configuração antiga, o comando agora avisa falado e a caixa Salvar histórico neste computador voltou às configurações, grupo Sistema, para ligar ou desligar quando quiser."
+msgstr "Corretti i comandi di guida e cronologia: la guida non blocca più NVDA all'apertura e la cronologia risponde di nuovo. Se la cronologia è disattivata in una vecchia configurazione, il comando ora lo dice a voce e la casella Salva la cronologia su questo computer è tornata nelle impostazioni, gruppo Sistema."
+
+msgid "Buscar no histórico:"
+msgstr "Cerca nella cronologia:"
+
+msgid "Itens do histórico:"
+msgstr "Elementi della cronologia:"
+
+msgid "Prévia do item:"
+msgstr "Anteprima dell'elemento:"
+
+msgid "Ajuda:"
+msgstr "Guida:"
+
+msgid "Ajuda"
+msgstr "Guida"
+
+msgid "Novidades:"
+msgstr "Novità:"
+
+msgid "Use as setas para ler a ajuda, item por item."
+msgstr "Usa le frecce per leggere la guida, elemento per elemento."
+
+msgid "A ajuda virou uma lista: cada assunto é um item com o texto completo, para ler com as setas para cima e para baixo, tanto pelo atalho e pelo menu quanto pelo botão Ajuda e pelo F1 da paleta. A janela de novidades, inclusive a que abre sozinha ao atualizar, também virou lista do mesmo jeito. Na janela de histórico, os campos de busca, a lista de itens e a prévia agora têm rótulos anunciados pelo NVDA."
+msgstr "La guida è diventata un elenco: ogni argomento è un elemento con il testo completo, da leggere con le frecce su e giù, sia dalla scorciatoia e dal menu sia dal pulsante Guida e da F1 nella tavolozza. Anche la finestra delle novità, compresa quella che si apre da sola dopo un aggiornamento, è diventata un elenco allo stesso modo. Nella finestra della cronologia, il campo di ricerca, l'elenco degli elementi e l'anteprima ora hanno etichette annunciate da NVDA."
+
+msgid "Na janela de histórico, o campo de busca agora anuncia o rótulo Buscar no histórico ao receber foco com Tab, como os outros campos."
+msgstr "Nella finestra della cronologia, il campo di ricerca ora annuncia la sua etichetta Cerca nella cronologia quando riceve il focus con Tab, come gli altri campi."

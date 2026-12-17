@@ -2152,3 +2152,51 @@ msgstr "Dictating silence now says \"No audio detected.\" and inserts nothing, i
 #: globalPlugins/accesscription/plugin.py (1.6.0)
 msgid "Descrever a tela, uma janela ou o foco funciona com a cortina de tela do NVDA ligada: ela é desligada só para a captura e religada imediatamente depois, exatamente como estava, temporária ou permanente, sem configuração para mexer. Se não der para desligar a cortina com segurança, o AccessCription avisa em vez de descrever uma tela preta."
 msgstr "Describing the screen, a window or the focus works with NVDA's screen curtain on: it is lifted only for the capture and restored immediately afterwards, exactly as it was, temporary or permanent, with no setting to change. If the curtain cannot be lifted safely, AccessCription warns instead of describing a black screen."
+
+msgid "A ajuda já está aberta."
+msgstr "Help is already open."
+
+msgid "Não foi possível abrir a ajuda. Veja o log do NVDA."
+msgstr "Could not open help. See the NVDA log."
+
+msgid "O histórico está desligado. Para ligar, abra as configurações do AccessCription, grupo Sistema, e marque Salvar histórico neste computador."
+msgstr "History is off. To turn it on, open AccessCription settings, System group, and check Save history on this computer."
+
+msgid "O histórico já está aberto."
+msgstr "History is already open."
+
+msgid "Não foi possível abrir o histórico. Veja o log do NVDA."
+msgstr "Could not open history. See the NVDA log."
+
+msgid "Salvar histórico neste computador"
+msgstr "Save history on this computer"
+
+msgid "Corrigidos os atalhos de ajuda e de histórico: a ajuda não congela mais o NVDA ao abrir, e o histórico volta a responder. Se o histórico estiver desligado numa configuração antiga, o comando agora avisa falado e a caixa Salvar histórico neste computador voltou às configurações, grupo Sistema, para ligar ou desligar quando quiser."
+msgstr "Fixed the help and history commands: help no longer freezes NVDA when it opens, and history answers again. If history is off in an old saved configuration, the command now says so out loud, and the Save history on this computer check box is back in settings, System group, to turn it on or off whenever you like."
+
+msgid "Buscar no histórico:"
+msgstr "Search history:"
+
+msgid "Itens do histórico:"
+msgstr "History items:"
+
+msgid "Prévia do item:"
+msgstr "Item preview:"
+
+msgid "Ajuda:"
+msgstr "Help:"
+
+msgid "Ajuda"
+msgstr "Help"
+
+msgid "Novidades:"
+msgstr "What's new:"
+
+msgid "Use as setas para ler a ajuda, item por item."
+msgstr "Use the arrow keys to read the help, one item at a time."
+
+msgid "A ajuda virou uma lista: cada assunto é um item com o texto completo, para ler com as setas para cima e para baixo, tanto pelo atalho e pelo menu quanto pelo botão Ajuda e pelo F1 da paleta. A janela de novidades, inclusive a que abre sozinha ao atualizar, também virou lista do mesmo jeito. Na janela de histórico, os campos de busca, a lista de itens e a prévia agora têm rótulos anunciados pelo NVDA."
+msgstr "Help is now a list: each topic is one item with the full text, readable with the up and down arrows, from the shortcut and the menu as well as the palette Help button and F1. The what's-new window, including the one that opens on its own after an update, is now a list in the same way. In the history window, the search field, the item list and the preview now have labels NVDA announces."
+
+msgid "Na janela de histórico, o campo de busca agora anuncia o rótulo Buscar no histórico ao receber foco com Tab, como os outros campos."
+msgstr "In the history window, the search field now announces its Search history label when it receives focus with Tab, like the other fields."

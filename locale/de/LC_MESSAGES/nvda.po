@@ -2152,3 +2152,51 @@ msgstr "Diktieren in Stille meldet jetzt „Kein Audio erkannt.“ und fügt nic
 #: globalPlugins/accesscription/plugin.py (1.6.0)
 msgid "Descrever a tela, uma janela ou o foco funciona com a cortina de tela do NVDA ligada: ela é desligada só para a captura e religada imediatamente depois, exatamente como estava, temporária ou permanente, sem configuração para mexer. Se não der para desligar a cortina com segurança, o AccessCription avisa em vez de descrever uma tela preta."
 msgstr "Bildschirm, Fenster oder Fokus zu beschreiben funktioniert mit eingeschaltetem NVDA-Bildschirmvorhang: Er wird nur für die Aufnahme gehoben und sofort danach genau wie vorher wiederhergestellt, vorübergehend oder dauerhaft, ohne Einstellung zu ändern. Kann der Vorhang nicht sicher gehoben werden, warnt AccessCription, statt einen schwarzen Bildschirm zu beschreiben."
+
+msgid "A ajuda já está aberta."
+msgstr "Die Hilfe ist bereits geöffnet."
+
+msgid "Não foi possível abrir a ajuda. Veja o log do NVDA."
+msgstr "Die Hilfe konnte nicht geöffnet werden. Siehe NVDA-Protokoll."
+
+msgid "O histórico está desligado. Para ligar, abra as configurações do AccessCription, grupo Sistema, e marque Salvar histórico neste computador."
+msgstr "Der Verlauf ist aus. Zum Einschalten die AccessCription-Einstellungen öffnen, Gruppe System, und Verlauf auf diesem Computer speichern aktivieren."
+
+msgid "O histórico já está aberto."
+msgstr "Der Verlauf ist bereits geöffnet."
+
+msgid "Não foi possível abrir o histórico. Veja o log do NVDA."
+msgstr "Der Verlauf konnte nicht geöffnet werden. Siehe NVDA-Protokoll."
+
+msgid "Salvar histórico neste computador"
+msgstr "Verlauf auf diesem Computer speichern"
+
+msgid "Corrigidos os atalhos de ajuda e de histórico: a ajuda não congela mais o NVDA ao abrir, e o histórico volta a responder. Se o histórico estiver desligado numa configuração antiga, o comando agora avisa falado e a caixa Salvar histórico neste computador voltou às configurações, grupo Sistema, para ligar ou desligar quando quiser."
+msgstr "Hilfe- und Verlauf-Befehle repariert: Die Hilfe friert NVDA beim Öffnen nicht mehr ein, und der Verlauf antwortet wieder. Ist der Verlauf in einer alten Konfiguration aus, sagt der Befehl das jetzt laut, und das Kontrollkästchen Verlauf auf diesem Computer speichern ist in den Einstellungen, Gruppe System, zurück."
+
+msgid "Buscar no histórico:"
+msgstr "Im Verlauf suchen:"
+
+msgid "Itens do histórico:"
+msgstr "Verlaufselemente:"
+
+msgid "Prévia do item:"
+msgstr "Elementvorschau:"
+
+msgid "Ajuda:"
+msgstr "Hilfe:"
+
+msgid "Ajuda"
+msgstr "Hilfe"
+
+msgid "Novidades:"
+msgstr "Neuigkeiten:"
+
+msgid "Use as setas para ler a ajuda, item por item."
+msgstr "Lesen Sie die Hilfe mit den Pfeiltasten, Element für Element."
+
+msgid "A ajuda virou uma lista: cada assunto é um item com o texto completo, para ler com as setas para cima e para baixo, tanto pelo atalho e pelo menu quanto pelo botão Ajuda e pelo F1 da paleta. A janela de novidades, inclusive a que abre sozinha ao atualizar, também virou lista do mesmo jeito. Na janela de histórico, os campos de busca, a lista de itens e a prévia agora têm rótulos anunciados pelo NVDA."
+msgstr "Die Hilfe ist jetzt eine Liste: Jedes Thema ist ein Element mit dem vollständigen Text, mit den Pfeiltasten auf und ab zu lesen, über die Tastenkombination und das Menü ebenso wie über die Hilfe-Schaltfläche und F1 in der Palette. Das Neuigkeiten-Fenster, auch das, das sich nach einem Update von selbst öffnet, ist jetzt auf dieselbe Weise eine Liste. Im Verlauf-Fenster haben das Suchfeld, die Elementliste und die Vorschau jetzt Beschriftungen, die NVDA ansagt."
+
+msgid "Na janela de histórico, o campo de busca agora anuncia o rótulo Buscar no histórico ao receber foco com Tab, como os outros campos."
+msgstr "Im Verlaufsfenster sagt das Suchfeld jetzt seine Beschriftung Verlauf durchsuchen an, wenn es mit Tab den Fokus erhält, wie die anderen Felder."

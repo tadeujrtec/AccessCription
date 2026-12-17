@@ -58,10 +58,21 @@ class HistoryDialog(wx.Dialog):
 		intro.Wrap(720)
 		root.Add(intro, 0, wx.EXPAND | wx.ALL, 8)
 
-		self.search = wx.SearchCtrl(panel, style=wx.TE_PROCESS_ENTER)
+		searchLabel = wx.StaticText(panel, label=_("Buscar no histórico:"))
+		root.Add(searchLabel, 0, wx.LEFT | wx.RIGHT, 8)
+
+		# 1.6.3: plain TextCtrl, not wx.SearchCtrl.  SearchCtrl is a
+		# composite whose inner edit takes focus without inheriting the
+		# label association, so NVDA did not announce "Buscar no
+		# histórico" on Tab (the label was only findable by object
+		# navigation).  A plain edit right after its StaticText label
+		# announces like the list and preview below, which work.
+		self.search = wx.TextCtrl(panel, style=wx.TE_PROCESS_ENTER)
 		self.search.SetName(_("Buscar no histórico"))
-		self.search.SetDescriptiveText(_("Filtrar por título ou resumo"))
 		root.Add(self.search, 0, wx.EXPAND | wx.LEFT | wx.RIGHT, 8)
+
+		listLabel = wx.StaticText(panel, label=_("Itens do histórico:"))
+		root.Add(listLabel, 0, wx.LEFT | wx.RIGHT | wx.TOP, 8)
 
 		self.listCtrl = wx.ListCtrl(panel, style=wx.LC_REPORT | wx.LC_SINGLE_SEL)
 		self.listCtrl.SetName(_("Itens do histórico"))
@@ -70,6 +81,9 @@ class HistoryDialog(wx.Dialog):
 		self.listCtrl.InsertColumn(2, _("Data"), width=140)
 		self.listCtrl.InsertColumn(3, _("Origem"), width=170)
 		root.Add(self.listCtrl, 1, wx.EXPAND | wx.ALL, 8)
+
+		previewLabel = wx.StaticText(panel, label=_("Prévia do item:"))
+		root.Add(previewLabel, 0, wx.LEFT | wx.RIGHT, 8)
 
 		self.preview = wx.TextCtrl(
 			panel,

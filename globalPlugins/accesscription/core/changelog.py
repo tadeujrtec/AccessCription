@@ -34,12 +34,37 @@ __all__ = [
 	"newsFor",
 	"shouldShowNews",
 	"formatNews",
+	"newsItems",
 ]
 
 #: Must match ``version`` in manifest.ini (checked by the tests).
-CURRENT_VERSION = "1.6.0"
+CURRENT_VERSION = "1.6.3"
 
 CHANGELOG = (
+	(
+		"1.6.3",
+		(
+			_(
+				"Na janela de histórico, o campo de busca agora anuncia o rótulo Buscar no histórico ao receber foco com Tab, como os outros campos."
+			),
+		),
+	),
+	(
+		"1.6.2",
+		(
+			_(
+				"A ajuda virou uma lista: cada assunto é um item com o texto completo, para ler com as setas para cima e para baixo, tanto pelo atalho e pelo menu quanto pelo botão Ajuda e pelo F1 da paleta. A janela de novidades, inclusive a que abre sozinha ao atualizar, também virou lista do mesmo jeito. Na janela de histórico, os campos de busca, a lista de itens e a prévia agora têm rótulos anunciados pelo NVDA."
+			),
+		),
+	),
+	(
+		"1.6.1",
+		(
+			_(
+				"Corrigidos os atalhos de ajuda e de histórico: a ajuda não congela mais o NVDA ao abrir, e o histórico volta a responder. Se o histórico estiver desligado numa configuração antiga, o comando agora avisa falado e a caixa Salvar histórico neste computador voltou às configurações, grupo Sistema, para ligar ou desligar quando quiser."
+			),
+		),
+	),
 	(
 		"1.6.0",
 		(
@@ -648,6 +673,15 @@ def shouldShowNews(seenVersion, version=CURRENT_VERSION, enabled=True) -> bool:
 	if not str(seenVersion or "").strip():
 		return True
 	return versionKey(version) > versionKey(seenVersion)
+
+
+def newsItems(entries) -> list:
+	"""List items for the window: version heading, then each change."""
+	items = []
+	for entryVersion, bullets in entries:
+		items.append(_("Versão {version}").format(version=entryVersion))
+		items.extend(bullets)
+	return items
 
 
 def formatNews(entries) -> str:

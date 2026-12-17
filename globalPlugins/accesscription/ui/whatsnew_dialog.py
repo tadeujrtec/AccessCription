@@ -1,9 +1,10 @@
 # -*- coding: UTF-8 -*-
 """What's-new window, shown once per update (the AccessWeather pattern).
 
-Modeless on purpose: it must never block NVDA startup or speech.  The text
-is a read-only multiline control so it can be read line by line, the
-checkbox turns the window off for future updates, and Esc closes.
+Modeless on purpose: it must never block NVDA startup or speech.  The
+news is a labelled list, one item per version heading or change, each
+read whole with the arrow keys (the same pattern as the help window),
+the checkbox turns the window off for future updates, and Esc closes.
 """
 
 from __future__ import annotations
@@ -22,7 +23,7 @@ class WhatsNewDialog(wx.Dialog):
 	button, Esc or the window's own close control.
 	"""
 
-	def __init__(self, parent, text: str, onClose=None):
+	def __init__(self, parent, items, onClose=None):
 		super().__init__(
 			parent,
 			title=_("AccessCription — Novidades"),
@@ -41,13 +42,17 @@ class WhatsNewDialog(wx.Dialog):
 		intro.Wrap(640)
 		root.Add(intro, 0, wx.EXPAND | wx.ALL, 8)
 
-		self.newsCtrl = wx.TextCtrl(
-			panel,
-			value=text or "",
-			style=wx.TE_MULTILINE | wx.TE_READONLY | wx.TE_RICH2,
-		)
-		self.newsCtrl.SetName(_("Novidades"))
-		root.Add(self.newsCtrl, 1, wx.EXPAND | wx.LEFT | wx.RIGHT, 8)
+		newsLabel = wx.StaticText(panel, label=_("Novidades:"))
+		root.Add(newsLabel, 0, wx.LEFT | wx.RIGHT, 8)
+
+		if isinstance(items, str):
+			items = [line.strip() for line in items.splitlines() if line.strip()]
+		self.newsList = wx.ListBox(panel, style=wx.LB_SINGLE | wx.LB_NEEDED_SB)
+		self.newsList.SetName(_("Novidades"))
+		self.newsList.Set(list(items or []))
+		if self.newsList.GetCount():
+			self.newsList.SetSelection(0)
+		root.Add(self.newsList, 1, wx.EXPAND | wx.LEFT | wx.RIGHT | wx.BOTTOM, 8)
 
 		self.dontShowCheck = wx.CheckBox(
 			panel,
@@ -76,8 +81,9 @@ class WhatsNewDialog(wx.Dialog):
 		if not self.IsShown():
 			self.Show()
 		self.Raise()
-		self.newsCtrl.SetFocus()
-		self.newsCtrl.SetInsertionPoint(0)
+		self.newsList.SetFocus()
+		if self.newsList.GetCount() and self.newsList.GetSelection() == wx.NOT_FOUND:
+			self.newsList.SetSelection(0)
 
 	# -- events ----------------------------------------------------------
 

@@ -9,6 +9,7 @@ import wx
 
 from ..core.i18n import _
 from ..core.text import removeDiacritics
+from .help_dialog import HelpDialog
 
 __all__ = ["PaletteAction", "PaletteDialog"]
 
@@ -153,7 +154,17 @@ class PaletteDialog(wx.Dialog):
 			"O atalho NVDA+Alt+Espaço abre esta paleta. Outros atalhos podem ser definidos em "
 			"NVDA, Preferências, Gestos de entrada, AccessCription."
 		)
-		wx.MessageBox(text, _("Ajuda do AccessCription"), wx.OK | wx.ICON_INFORMATION, self)
+		if getattr(self, "_helpOpen", False):
+			return
+		self._helpOpen = True
+		try:
+			dialog = HelpDialog(self, text)
+			try:
+				dialog.ShowModal()
+			finally:
+				dialog.destroy()
+		finally:
+			self._helpOpen = False
 
 	def _onCharHook(self, event) -> None:
 		code = event.GetKeyCode()

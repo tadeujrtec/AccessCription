@@ -39,7 +39,7 @@ modello locale e avvisa. Se il fornitore è sovraccarico o la connessione cade, 
 
 ## Installazione
 
-1. Scarica `AccessCription-1.6.0.nvda-addon` dalla pagina delle versioni.
+1. Scarica `AccessCription-1.6.3.nvda-addon` dalla pagina delle versioni.
 2. Premi Invio sul file, oppure usa il menu NVDA → Strumenti → Negozio dei
    componenti aggiuntivi → Installa da file.
 3. Riavvia NVDA quando richiesto.

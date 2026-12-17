@@ -41,7 +41,7 @@ zurück und warnt. Ist der Anbieter überlastet oder bricht die Verbindung ab, w
 
 ## Installation
 
-1. Laden Sie `AccessCription-1.6.0.nvda-addon` von der Releases-Seite
+1. Laden Sie `AccessCription-1.6.3.nvda-addon` von der Releases-Seite
    herunter.
 2. Drücken Sie auf der Datei die Eingabetaste, oder verwenden Sie
    NVDA-Menü → Werkzeuge → Add-on-Store → Aus Datei installieren.

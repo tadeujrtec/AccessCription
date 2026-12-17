@@ -62,6 +62,7 @@ from .ui.palette import PaletteAction, PaletteDialog
 from .ui.result import ResultPanel
 from .ui.rewrite_mode_dialog import RewriteModeDialog
 from .ui.speech import SpeechStreamer, lastSpoken, message, speak, suppressCapture
+from .ui.help_dialog import HelpDialog
 from .ui.whatsnew_dialog import WhatsNewDialog
 
 
@@ -1197,7 +1198,40 @@ class AccessCriptionPlugin:
 		)
 
 	def showHelp(self) -> None:
-		wx.MessageBox(self._helpText(), _("Ajuda do AccessCription"), wx.OK | wx.ICON_INFORMATION, gui.mainFrame)
+		"""Shows help after the script returns (1.6.1 freeze fix).
+
+		wx.MessageBox directly inside a script froze NVDA, the same
+		class of bug as the 1.0.9 rewrite dialog: defer with
+		wx.CallAfter plus pre/postPopup, log each step, and speak
+		any error instead of hanging.
+		"""
+		if getattr(self, "_helpOpen", False):
+			message(_("A ajuda já está aberta."))
+			return
+		self._helpOpen = True
+		_LOGGER.info("help command: started")
+
+		def show() -> None:
+			try:
+				_LOGGER.info("help dialog: opening")
+				gui.mainFrame.prePopup()
+				try:
+					with suppressCapture():
+						dialog = HelpDialog(gui.mainFrame, self._helpText())
+						try:
+							dialog.ShowModal()
+						finally:
+							dialog.destroy()
+				finally:
+					gui.mainFrame.postPopup()
+				_LOGGER.info("help dialog: closed")
+			except Exception:
+				_LOGGER.exception("could not open help")
+				message(_("Não foi possível abrir a ajuda. Veja o log do NVDA."))
+			finally:
+				self._helpOpen = False
+
+		wx.CallAfter(show)
 
 	# -- what's new ------------------------------------------------------
 
@@ -1249,7 +1283,7 @@ class AccessCriptionPlugin:
 					self._whatsNewDialog = None
 				dialog = WhatsNewDialog(
 					gui.mainFrame,
-					whatsNew.formatNews(entries),
+					whatsNew.newsItems(entries),
 					onClose=self._whatsNewClosed,
 				)
 				self._whatsNewDialog = dialog
@@ -1582,7 +1616,7 @@ class AccessCriptionPlugin:
 		return spoken
 
 	def _showDescribeError(self, error: ProviderError, selection) -> None:
-		message = errors.userMessage(error, selection.displayName)
+		text = errors.userMessage(error, selection.displayName)
 		diagnosticText = errors.diagnostic(
 			error,
 			context=f"task=describe provider={selection.providerId} model={selection.model}",
@@ -1592,17 +1626,17 @@ class AccessCriptionPlugin:
 		panel = self._ensurePanel()
 		if panel is not None:
 			panel.showError(
-				message,
+				text,
 				diagnosticText,
 				status=_("Erro em {name}").format(name=selection.displayName),
 				present=options["show"],
 			)
 		if options["speak"]:
-			speak(message)
+			speak(text)
 		elif not options["show"]:
-			message(message)
+			message(text)
 		if error.code in {E_CONFIG, E_LOCAL}:
-			wx.CallAfter(self._offerRuntimeSetup, message)
+			wx.CallAfter(self._offerRuntimeSetup, text)
 
 	def _offerRuntimeSetup(self, message: str) -> None:
 		if (
@@ -3367,28 +3401,69 @@ class AccessCriptionPlugin:
 	# -- history ---------------------------------------------------------
 
 	def openHistory(self) -> None:
+		"""Opens history after the script returns (1.6.1 fix).
+
+		Two bugs met here: with history off in an old saved config
+		(and no settings toggle left after the simplification) a
+		local variable shadowed the speech ``message`` function, so
+		the command died silently; and with history on, ShowModal
+		ran directly inside the script, the freeze class fixed for
+		rewrite in 1.1.0 and for help above. The toggle is back in
+		settings (System group), so off is a choice with a spoken
+		explanation, never a dead command.
+		"""
+		_LOGGER.info("history command: started enabled=%s", self._historyEnabled())
 		if not self._historyEnabled():
-			message = _("O histórico está desativado ou o modo privacidade está ativo.")
-			message(message)
-			wx.CallAfter(wx.MessageBox, message, _("Histórico"), wx.OK | wx.ICON_INFORMATION, gui.mainFrame)
+			message(
+				_(
+					"O histórico está desligado. Para ligar, abra as configurações "
+					"do AccessCription, grupo Sistema, e marque Salvar histórico "
+					"neste computador."
+				)
+			)
 			return
-		self._pruneHistory()
+		if getattr(self, "_historyOpen", False):
+			message(_("O histórico já está aberto."))
+			return
+		self._historyOpen = True
 		target = None
 		try:
 			target = api.getFocusObject()
 		except Exception:
 			pass
-		action, text = openHistoryDialog(gui.mainFrame, self.history, targetFocus=target)
-		if action == "insert" and text:
-			if target is not None and pasteText(
-				text, target, onPasted=lambda: message(_("Item inserido."))
-			):
-				pass
-			else:
-				self._copyWithMessage(
-					text,
-					_("Não foi possível inserir; o texto está na área de transferência."),
-				)
+
+		def show() -> None:
+			action, text = "", ""
+			try:
+				self._pruneHistory()
+				_LOGGER.info("history dialog: opening")
+				gui.mainFrame.prePopup()
+				try:
+					with suppressCapture():
+						action, text = openHistoryDialog(
+							gui.mainFrame, self.history, targetFocus=target
+						)
+				finally:
+					gui.mainFrame.postPopup()
+				_LOGGER.info("history dialog: closed action=%s", action or "none")
+			except Exception:
+				_LOGGER.exception("could not open history")
+				message(_("Não foi possível abrir o histórico. Veja o log do NVDA."))
+				return
+			finally:
+				self._historyOpen = False
+			if action == "insert" and text:
+				if target is not None and pasteText(
+					text, target, onPasted=lambda: message(_("Item inserido."))
+				):
+					pass
+				else:
+					self._copyWithMessage(
+						text,
+						_("Não foi possível inserir; o texto está na área de transferência."),
+					)
+
+		wx.CallAfter(show)
 
 	def _contextLabel(self, options: dict) -> str:
 		labels = []
@@ -3404,9 +3479,9 @@ class AccessCriptionPlugin:
 			return _("Sem contexto anexado")
 		return _("Contexto: {items}").format(items=", ".join(labels))
 
-	def _copyWithMessage(self, text: str, message: str) -> None:
+	def _copyWithMessage(self, text: str, announcement: str) -> None:
 		if copyText(text):
-			message(message)
+			message(announcement)
 
 	# -- result panel ----------------------------------------------------
 

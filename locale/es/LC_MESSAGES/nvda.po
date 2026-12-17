@@ -2152,3 +2152,51 @@ msgstr "Dictar en silencio ahora avisa \"No se detectó ningún audio.\" y no in
 #: globalPlugins/accesscription/plugin.py (1.6.0)
 msgid "Descrever a tela, uma janela ou o foco funciona com a cortina de tela do NVDA ligada: ela é desligada só para a captura e religada imediatamente depois, exatamente como estava, temporária ou permanente, sem configuração para mexer. Se não der para desligar a cortina com segurança, o AccessCription avisa em vez de descrever uma tela preta."
 msgstr "Describir la pantalla, una ventana o el foco funciona con la cortina de pantalla de NVDA activada: se desactiva solo para la captura y se reactiva inmediatamente después, exactamente como estaba, temporal o permanente, sin ningún ajuste que cambiar. Si la cortina no se puede desactivar con seguridad, AccessCription avisa en lugar de describir una pantalla negra."
+
+msgid "A ajuda já está aberta."
+msgstr "La ayuda ya está abierta."
+
+msgid "Não foi possível abrir a ajuda. Veja o log do NVDA."
+msgstr "No se pudo abrir la ayuda. Consulta el registro de NVDA."
+
+msgid "O histórico está desligado. Para ligar, abra as configurações do AccessCription, grupo Sistema, e marque Salvar histórico neste computador."
+msgstr "El historial está desactivado. Para activarlo, abre los ajustes de AccessCription, grupo Sistema, y marca Guardar el historial en este ordenador."
+
+msgid "O histórico já está aberto."
+msgstr "El historial ya está abierto."
+
+msgid "Não foi possível abrir o histórico. Veja o log do NVDA."
+msgstr "No se pudo abrir el historial. Consulta el registro de NVDA."
+
+msgid "Salvar histórico neste computador"
+msgstr "Guardar el historial en este ordenador"
+
+msgid "Corrigidos os atalhos de ajuda e de histórico: a ajuda não congela mais o NVDA ao abrir, e o histórico volta a responder. Se o histórico estiver desligado numa configuração antiga, o comando agora avisa falado e a caixa Salvar histórico neste computador voltou às configurações, grupo Sistema, para ligar ou desligar quando quiser."
+msgstr "Corregidos los comandos de ayuda e historial: la ayuda ya no congela NVDA al abrirse y el historial vuelve a responder. Si el historial está desactivado en una configuración antigua, el comando ahora lo dice en voz alta y la casilla Guardar el historial en este ordenador volvió a los ajustes, grupo Sistema."
+
+msgid "Buscar no histórico:"
+msgstr "Buscar en el historial:"
+
+msgid "Itens do histórico:"
+msgstr "Elementos del historial:"
+
+msgid "Prévia do item:"
+msgstr "Vista previa del elemento:"
+
+msgid "Ajuda:"
+msgstr "Ayuda:"
+
+msgid "Ajuda"
+msgstr "Ayuda"
+
+msgid "Novidades:"
+msgstr "Novedades:"
+
+msgid "Use as setas para ler a ajuda, item por item."
+msgstr "Usa las flechas para leer la ayuda, elemento por elemento."
+
+msgid "A ajuda virou uma lista: cada assunto é um item com o texto completo, para ler com as setas para cima e para baixo, tanto pelo atalho e pelo menu quanto pelo botão Ajuda e pelo F1 da paleta. A janela de novidades, inclusive a que abre sozinha ao atualizar, também virou lista do mesmo jeito. Na janela de histórico, os campos de busca, a lista de itens e a prévia agora têm rótulos anunciados pelo NVDA."
+msgstr "La ayuda ahora es una lista: cada tema es un elemento con el texto completo, para leer con las flechas arriba y abajo, tanto desde el atajo y el menú como desde el botón Ayuda y el F1 de la paleta. La ventana de novedades, incluida la que se abre sola al actualizar, también es ahora una lista del mismo modo. En la ventana de historial, el campo de búsqueda, la lista de elementos y la vista previa ahora tienen etiquetas que NVDA anuncia."
+
+msgid "Na janela de histórico, o campo de busca agora anuncia o rótulo Buscar no histórico ao receber foco com Tab, como os outros campos."
+msgstr "En la ventana de historial, el campo de búsqueda ahora anuncia su etiqueta Buscar en el historial al recibir el foco con Tab, como los demás campos."

@@ -36,7 +36,7 @@ says so. If the provider is overloaded or the connection drops, the online call 
 
 ## Install
 
-1. Download `AccessCription-1.6.0.nvda-addon` from the releases page.
+1. Download `AccessCription-1.6.3.nvda-addon` from the releases page.
 2. Press Enter on the file, or use NVDA menu → Tools → Add-on Store →
    Install from file.
 3. Restart NVDA when asked.

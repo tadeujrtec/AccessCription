@@ -324,9 +324,9 @@ class RuntimeDialog(wx.Dialog):
 		wx.MessageBox(message, _title(), wx.OK | wx.ICON_ERROR, self)
 
 	@staticmethod
-	def _announce(message: str) -> None:
+	def _announce(announcement: str) -> None:
 		try:
-			message(message)
+			message(announcement)
 		except Exception:
 			pass
 

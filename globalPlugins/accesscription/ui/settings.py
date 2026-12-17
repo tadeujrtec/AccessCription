@@ -429,6 +429,9 @@ class AccessCriptionSettingsPanel(_BasePanel):
 		self.showWhatsNewCheck = system.check(
 			_("Mostrar novidades ao atualizar")
 		)
+		self.historyCheck = system.check(
+			_("Salvar histórico neste computador")
+		)
 		(self.whatsNewButton,) = system.buttons(
 			(_("&Ler as novidades"), self._onWhatsNew),
 		)
@@ -721,6 +724,9 @@ class AccessCriptionSettingsPanel(_BasePanel):
 		self.showWhatsNewCheck.SetValue(
 			bool(addonConfig.getValue(("showWhatsNew",), True))
 		)
+		self.historyCheck.SetValue(
+			bool(addonConfig.getValue(("history",), True))
+		)
 		self._setChoice(self.dictateMode, addonConfig.getValue(("tasks", "dictate", "mode"), "review"))
 		self._setChoice(self.dictateCleanup, addonConfig.getValue(("tasks", "dictate", "cleanup"), "off"))
 		self.dictatePunctuation.SetValue(
@@ -838,6 +844,9 @@ class AccessCriptionSettingsPanel(_BasePanel):
 		)
 		addonConfig.setValue(
 			("showWhatsNew",), bool(self.showWhatsNewCheck.GetValue())
+		)
+		addonConfig.setValue(
+			("history",), bool(self.historyCheck.GetValue())
 		)
 		addonConfig.setValue(
 			("tasks", "dictate", "language"),

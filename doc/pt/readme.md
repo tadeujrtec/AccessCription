@@ -33,7 +33,7 @@ sozinho para o modelo local e avisa. Se o provedor estiver sobrecarregado ou a c
 
 ## Instalação
 
-1. Baixe `AccessCription-1.6.0.nvda-addon` na página de releases.
+1. Baixe `AccessCription-1.6.3.nvda-addon` na página de releases.
 2. Pressione Enter sobre o arquivo, ou use NVDA, Ferramentas, Loja de add-ons,
    Instalar a partir de arquivo.
 3. Reinicie o NVDA quando solicitado.
