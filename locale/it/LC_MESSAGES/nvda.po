@@ -1,0 +1,2154 @@
+# AccessCription it translation. Source strings are Portuguese.
+msgid ""
+msgstr ""
+"Language: it\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: globalPlugins/accesscription/ui/settings.py:224
+msgid "&Baixar e gerenciar modelos…"
+msgstr "&Scarica e gestisci i modelli…"
+
+#: globalPlugins/accesscription/ui/dictate_dialog.py:60
+#: globalPlugins/accesscription/ui/rewrite_dialog.py:68
+msgid "&Cancelar"
+msgstr "&Annulla"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:84
+msgid "&Cancelar download"
+msgstr "&Annulla il download"
+
+#: globalPlugins/accesscription/plugin.py:304
+msgid "&Configurações…"
+msgstr "&Impostazioni…"
+
+#: globalPlugins/accesscription/ui/dictate_dialog.py:59
+#: globalPlugins/accesscription/ui/history_dialog.py:82
+#: globalPlugins/accesscription/ui/result.py:49
+msgid "&Copiar"
+msgstr "&Copia"
+
+#: globalPlugins/accesscription/ui/history_dialog.py:188
+msgid "&Desafixar"
+msgstr "Rimuovi &fissaggio"
+
+#: globalPlugins/accesscription/plugin.py:292
+msgid "&Descrever a janela atual"
+msgstr "&Descrivi la finestra corrente"
+
+#: globalPlugins/accesscription/plugin.py:293
+msgid "&Ditar por voz"
+msgstr "Dettatura &vocale"
+
+#: globalPlugins/accesscription/ui/palette.py:67
+msgid "&Executar"
+msgstr "&Esegui"
+
+#: globalPlugins/accesscription/ui/history_dialog.py:91
+msgid "&Exportar…"
+msgstr "&Esporta…"
+
+#: globalPlugins/accesscription/ui/ask_dialog.py:83
+#: globalPlugins/accesscription/ui/history_dialog.py:94
+#: globalPlugins/accesscription/ui/palette.py:69
+msgid "&Fechar"
+msgstr "&Chiudi"
+
+#: globalPlugins/accesscription/ui/history_dialog.py:85
+#: globalPlugins/accesscription/ui/history_dialog.py:186
+#: globalPlugins/accesscription/ui/history_dialog.py:188
+msgid "&Fixar"
+msgstr "&Fissa"
+
+#: globalPlugins/accesscription/plugin.py:302
+#: globalPlugins/accesscription/ui/ask_dialog.py:81
+msgid "&Histórico…"
+msgstr "&Cronologia…"
+
+#: globalPlugins/accesscription/ui/dictate_dialog.py:58
+#: globalPlugins/accesscription/ui/history_dialog.py:83
+#: globalPlugins/accesscription/ui/result.py:50
+msgid "&Inserir"
+msgstr "&Inserisci"
+
+#: globalPlugins/accesscription/plugin.py:303
+msgid "&Modelos e runtime local…"
+msgstr "&Modelli e runtime locale…"
+
+#: globalPlugins/accesscription/ui/result.py:52
+msgid "&Modelo…"
+msgstr "&Modello…"
+
+#: globalPlugins/accesscription/ui/ask_dialog.py:80
+msgid "&Nova conversa"
+msgstr "&Nuova conversazione"
+
+#: globalPlugins/accesscription/ui/ask_dialog.py:79
+#: globalPlugins/accesscription/ui/result.py:53
+msgid "&Parar"
+msgstr "&Arresta"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:87
+msgid "&Parar modelos"
+msgstr "&Arresta i modelli"
+
+#: globalPlugins/accesscription/ui/ask_dialog.py:78
+msgid "&Perguntar"
+msgstr "&Chiedi"
+
+#: globalPlugins/accesscription/plugin.py:300
+msgid "&Perguntar sobre conteúdo…"
+msgstr "&Chiedi sul contenuto…"
+
+#: globalPlugins/accesscription/plugin.py:299
+msgid "&Reescrever a seleção"
+msgstr "&Riscrivi la selezione"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:83
+msgid "&Remover"
+msgstr "&Rimuovi"
+
+#: globalPlugins/accesscription/ui/history_dialog.py:84
+msgid "&Renomear…"
+msgstr "&Rinomina…"
+
+#: globalPlugins/accesscription/ui/result.py:51
+msgid "&Repetir"
+msgstr "&Ripeti"
+
+#: globalPlugins/accesscription/ui/settings.py:327
+msgid "&Restaurar padrões"
+msgstr "&Ripristina i valori predefiniti"
+
+#: globalPlugins/accesscription/ui/rewrite_dialog.py:66
+msgid "&Substituir"
+msgstr "&Sostituisci"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:86
+msgid "&Testar modelos agora"
+msgstr "&Testa i modelli ora"
+
+#: globalPlugins/accesscription/plugin.py:295
+msgid "&Traduzir a seleção"
+msgstr "&Traduci la selezione"
+
+#: globalPlugins/accesscription/plugin.py:935
+msgid "A gravação ficou vazia. Tente novamente."
+msgstr "La registrazione è vuota. Riprova."
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:398
+msgid "A placa de vídeo foi escolhida nas configurações, mas o motor Vulkan ainda não foi baixado: selecione-o na lista acima e baixe. Até lá, o processador é usado."
+msgstr "La scheda video è stata scelta nelle impostazioni, ma il motore Vulkan non è ancora stato scaricato: selezionalo nell'elenco qui sopra e scaricalo. Nel frattempo viene usato il processore."
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:404
+msgid "A placa de vídeo não respondeu, então o processador assumiu."
+msgstr "La scheda video non ha risposto, quindi è subentrato il processore."
+
+#: globalPlugins/accesscription/ui/settings.py:290
+msgid "A tradução roda neste computador, com o mesmo modelo da descrição. Os comandos de ditar e traduzir e de traduzir texto podem receber atalhos em Gestos de entrada."
+msgstr "La traduzione funziona su questo computer, con lo stesso modello della descrizione. Ai comandi per dettare e tradurre e per tradurre il testo possono essere assegnate scorciatoie nei Gesti di immissione."
+
+#: globalPlugins/accesscription/plugin.py:588
+msgid "A área de transferência não tem imagem nem texto para descrever. Copie uma imagem primeiro."
+msgstr "Gli appunti non contengono né un'immagine né testo da descrivere. Prima copia un'immagine."
+
+#: globalPlugins/accesscription/plugin.py:580
+msgid "A área de transferência tem um arquivo que não é imagem. Copie uma foto ou imagem primeiro."
+msgstr "Gli appunti contengono un file che non è un'immagine. Prima copia una foto o un'immagine."
+
+#: globalPlugins/accesscription/plugin.py:305
+#: globalPlugins/accesscription/ui/palette.py:68
+msgid "A&juda"
+msgstr "&Guida"
+
+#: globalPlugins/accesscription/plugin.py:1977
+msgid "Abre a ajuda do AccessCription"
+msgstr "Apre la guida di AccessCription"
+
+#: globalPlugins/accesscription/plugin.py:428
+msgid "Abre a categoria do addon nas configurações do NVDA."
+msgstr "Apre la categoria del componente aggiuntivo nelle impostazioni di NVDA."
+
+#: globalPlugins/accesscription/plugin.py:1911
+msgid "Abre a paleta de comandos do AccessCription"
+msgstr "Apre la palette dei comandi di AccessCription"
+
+#: globalPlugins/accesscription/plugin.py:1961
+msgid "Abre as configurações do AccessCription"
+msgstr "Apre le impostazioni di AccessCription"
+
+#: globalPlugins/accesscription/plugin.py:1973
+msgid "Abre o gerenciador de modelos do AccessCription"
+msgstr "Apre il gestore dei modelli di AccessCription"
+
+#: globalPlugins/accesscription/plugin.py:1957
+msgid "Abre o histórico do AccessCription"
+msgstr "Apre la cronologia di AccessCription"
+
+#: globalPlugins/accesscription/ui/settings.py:326
+msgid "Abrir &log"
+msgstr "Apri il &log"
+
+#: globalPlugins/accesscription/plugin.py:291
+msgid "Abrir &paleta"
+msgstr "Apri la &palette dei comandi"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:85
+msgid "Abrir &pasta"
+msgstr "Apri la &cartella"
+
+#: globalPlugins/accesscription/ui/settings.py:325
+msgid "Abrir &pasta de dados"
+msgstr "Apri la &cartella dei dati"
+
+#: globalPlugins/accesscription/plugin.py:57
+#: globalPlugins/accesscription/plugin.py:306
+#: globalPlugins/accesscription/plugin.py:857
+msgid "AccessCription"
+msgstr "AccessCription"
+
+#: globalPlugins/accesscription/plugin.py:518
+msgid "AccessCription usa IA que roda neste computador, sem internet, para descrever telas, ditar, reescrever e responder perguntas.\n\nAtalho fixo: NVDA+Alt+Espaço abre a paleta. Outros comandos podem receber atalhos em NVDA, Preferências, Gestos de entrada, categoria AccessCription — o addon nunca cria conflitos sozinho.\n\nDitar: o mesmo comando inicia e encerra a gravação. O texto abre para revisão por padrão; você pode escolher inserir direto ou apenas copiar nas configurações.\n\nDitar e traduzir: dite em um idioma e o texto entra já traduzido para o idioma de destino das configurações.\n\nTraduzir: traduz a seleção ou a área de transferência entre os idiomas escolhidos nas configurações, sem sair deste computador.\n\nReescrever: substitui direto o texto selecionado pelo texto reescrito. Se não der para substituir, o resultado vai para a área de transferência.\n\nPerguntar: conversa com contexto de seleção, área de transferência ou tela, com histórico cifrado.\n\nEnquanto uma tarefa trabalha, um bipe curto a cada 2 segundos mostra que ela não travou; dá para desligar em Configurações, grupo Resultados, \"Bipar enquanto trabalha\". Tarefas rápidas não bipam e a gravação do ditado nunca bipa.\n\nParar os modelos e liberar memória: fecha os modelos locais e libera a memória, cancelando qualquer tarefa ou gravação em andamento, pela paleta ou por um atalho atribuído no gestor de gestos. No próximo uso eles acordam sozinhos.\n\nPrivacidade: nada sai deste computador. Só o download dos modelos usa a internet. O histórico fica cifrado com a sua conta do Windows."
+msgstr "AccessCription usa un'intelligenza artificiale che funziona su questo computer, senza Internet, per descrivere schermate, dettare, riscrivere e rispondere alle domande.\n\nScorciatoia fissa: NVDA+Alt+Spazio apre la palette dei comandi. Altri comandi possono ricevere scorciatoie in NVDA, Preferenze, Gesti di immissione, categoria AccessCription: il componente aggiuntivo non crea mai conflitti da solo.\n\nDettatura: lo stesso comando avvia e interrompe la registrazione. Per impostazione predefinita il testo si apre per la revisione; nelle impostazioni puoi scegliere di inserirlo direttamente o di copiarlo soltanto.\n\nDettare e tradurre: detta in una lingua e il testo viene inserito già tradotto nella lingua di destinazione impostata.\n\nTradurre: traduce la selezione o gli appunti tra le lingue scelte nelle impostazioni, senza uscire da questo computer.\n\nRiscrivere: sostituisce direttamente il testo selezionato con il testo riscritto. Se la sostituzione non è possibile, il risultato va negli appunti.\n\nChiedere: conversazione con il contesto della selezione, degli appunti o della schermata, con cronologia cifrata.\n\nMentre un'attività è in corso, un breve segnale acustico ogni 2 secondi indica che non si è bloccata; puoi disattivarlo in Impostazioni, gruppo Risultati, \"Segnale acustico durante il lavoro\". Le attività rapide non emettono segnali acustici e la registrazione della dettatura non ne emette mai.\n\nArrestare i modelli e liberare memoria: chiude i modelli locali e libera la memoria, annullando qualsiasi attività o registrazione in corso, dalla palette dei comandi o con una scorciatoia assegnata nei Gesti di immissione. Al prossimo utilizzo si riavviano da soli.\n\nPrivacy: nulla esce da questo computer. Solo il download dei modelli usa Internet. La cronologia è cifrata con il tuo account Windows."
+
+#: globalPlugins/accesscription/plugin.py:664
+msgid "AccessCription — Descrição"
+msgstr "AccessCription — Descrizione"
+
+#: globalPlugins/accesscription/ui/dictate_dialog.py:26
+msgid "AccessCription — Ditado"
+msgstr "AccessCription — Dettatura"
+
+#: globalPlugins/accesscription/ui/history_dialog.py:36
+msgid "AccessCription — Histórico"
+msgstr "AccessCription — Cronologia"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:34
+msgid "AccessCription — Modelos e runtime local"
+msgstr "AccessCription — Modelli e runtime locale"
+
+#: globalPlugins/accesscription/ui/ask_dialog.py:20
+msgid "AccessCription — Perguntar"
+msgstr "AccessCription — Chiedi"
+
+#: globalPlugins/accesscription/ui/rewrite_dialog.py:25
+msgid "AccessCription — Reescrever"
+msgstr "AccessCription — Riscrivi"
+
+#: globalPlugins/accesscription/ui/result.py:22
+#: globalPlugins/accesscription/ui/result.py:112
+msgid "AccessCription — Resultado"
+msgstr "AccessCription — Risultato"
+
+#: globalPlugins/accesscription/plugin.py:1230
+msgid "AccessCription — Tradução"
+msgstr "AccessCription — Traduzione"
+
+#: globalPlugins/accesscription/ui/settings.py:262
+msgid "Aceitar comandos de pontuação falados (vírgula, ponto, nova linha…)"
+msgstr "Accetta i comandi di punteggiatura pronunciati (virgola, punto, nuova riga…)"
+
+#: globalPlugins/accesscription/plugin.py:534
+#: globalPlugins/accesscription/plugin.py:443
+#: globalPlugins/accesscription/ui/palette.py:156
+msgid "Ajuda do AccessCription"
+msgstr "Guida di AccessCription"
+
+#: globalPlugins/accesscription/ui/history_dialog.py:301
+msgid "Apagar todos os itens do histórico? Esta ação não pode ser desfeita."
+msgstr "Cancellare tutti gli elementi della cronologia? Questa azione non può essere annullata."
+
+#: globalPlugins/accesscription/plugin.py:443
+msgid "Atalhos, privacidade e dicas."
+msgstr "Scorciatoie, privacy e suggerimenti."
+
+#: globalPlugins/accesscription/ui/settings.py:343
+#: globalPlugins/accesscription/ui/settings.py:209
+#: globalPlugins/accesscription/ui/settings.py:366
+msgid "Automático (recomendado)"
+msgstr "Automatico (consigliato)"
+
+#: globalPlugins/accesscription/ui/settings.py:215
+msgid "Automático usa o processador, que foi o mais rápido nos testes com placa de vídeo integrada. Escolha Placa de vídeo só se o computador tiver uma placa dedicada; nesse caso baixe também o motor Vulkan em Baixar e gerenciar modelos. Se a placa não funcionar, o AccessCription volta sozinho para o processador."
+msgstr "Automatico usa il processore, che è risultato il più veloce nei test con scheda video integrata. Scegli Scheda video solo se il computer dispone di una scheda dedicata; in tal caso scarica anche il motore Vulkan in Scarica e gestisci i modelli. Se la scheda non funziona, AccessCription torna automaticamente al processore."
+
+#: globalPlugins/accesscription/plugin.py:366
+msgid "Ação inteligente para este contexto."
+msgstr "Azione intelligente per questo contesto."
+
+#: globalPlugins/accesscription/ui/palette.py:59
+msgid "Ações disponíveis"
+msgstr "Azioni disponibili"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:283
+msgid "Baixando {name} ({size})…"
+msgstr "Download di {name} ({size}) in corso…"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:299
+msgid "Baixando… {percent}% — {done} de {total}"
+msgstr "Download in corso… {percent}% — {done} di {total}"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:82
+msgid "Baixar &recomendados"
+msgstr "Scarica i &consigliati"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:81
+msgid "Baixar &selecionados"
+msgstr "Scarica i &selezionati"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:248
+msgid "Baixar {count} componente(s), cerca de {size}? O download pode ser retomado depois."
+msgstr "Scaricare {count} componente/i, circa {size}? Il download potrà essere ripreso in seguito."
+
+#: globalPlugins/accesscription/plugin.py:433
+msgid "Baixar, atualizar e remover os modelos que rodam neste computador."
+msgstr "Scarica, aggiorna e rimuove i modelli che funzionano su questo computer."
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:49
+msgid "Baixe uma vez e use tudo sem internet. O llama.cpp cuida de descrever, reescrever e perguntar; o whisper.cpp transcreve o ditado. Os arquivos ficam na pasta de dados do AccessCription e são verificados por SHA-256."
+msgstr "Scaricali una volta e usa tutto senza Internet. llama.cpp si occupa di descrivere, riscrivere e rispondere alle domande; whisper.cpp trascrive la dettatura. I file si trovano nella cartella dei dati di AccessCription e sono verificati tramite SHA-256."
+
+#: globalPlugins/accesscription/ui/settings.py:303
+msgid "Bipar enquanto trabalha"
+msgstr "Segnale acustico durante il lavoro"
+
+#: globalPlugins/accesscription/ui/palette.py:54
+msgid "Buscar ação"
+msgstr "Cerca azione"
+
+#: globalPlugins/accesscription/ui/history_dialog.py:61
+msgid "Buscar no histórico"
+msgstr "Cerca nella cronologia"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:338
+msgid "Cancelando com segurança…"
+msgstr "Annullamento sicuro in corso…"
+
+#: globalPlugins/accesscription/plugin.py:1880
+msgid "Cancelando e parando o modelo para liberar o processador…"
+msgstr "Annullamento e arresto del modello per liberare il processore in corso…"
+
+#: globalPlugins/accesscription/plugin.py:1680
+#: globalPlugins/accesscription/plugin.py:1883
+msgid "Cancelando…"
+msgstr "Annullamento in corso…"
+
+#: globalPlugins/accesscription/plugin.py:378
+msgid "Captura e descreve com o provedor configurado."
+msgstr "Cattura e descrive con il provider configurato."
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:63
+msgid "Componente"
+msgstr "Componente"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:62
+msgid "Componentes do runtime local"
+msgstr "Componenti del runtime locale"
+
+#: globalPlugins/accesscription/plugin.py:831
+msgid "Configurar runtime local"
+msgstr "Configura il runtime locale"
+
+#: globalPlugins/accesscription/core/errors.py:129
+msgid "Configuração incompleta do AccessCription. Abra Preferências, Configurações do NVDA, AccessCription."
+msgstr "Configurazione di AccessCription incompleta. Apri Preferenze, Impostazioni di NVDA, AccessCription."
+
+#: globalPlugins/accesscription/core/errors.py:126
+msgid "Configuração incompleta do AccessCription: {detail} Abra Preferências, Configurações do NVDA, AccessCription."
+msgstr "Configurazione di AccessCription incompleta: {detail} Apri Preferenze, Impostazioni di NVDA, AccessCription."
+
+#: globalPlugins/accesscription/plugin.py:427
+msgid "Configurações do AccessCription…"
+msgstr "Impostazioni di AccessCription…"
+
+#: globalPlugins/accesscription/ui/ask_dialog.py:44
+msgid "Contexto enviado"
+msgstr "Contesto inviato"
+
+#: globalPlugins/accesscription/plugin.py:1720
+msgid "Contexto: {items}"
+msgstr "Contesto: {items}"
+
+#: globalPlugins/accesscription/ui/history_dialog.py:200
+msgid "Conteúdo copiado"
+msgstr "Contenuto copiato"
+
+#: globalPlugins/accesscription/plugin.py:1655
+#: globalPlugins/accesscription/ui/ask_dialog.py:41
+#: globalPlugins/accesscription/ui/history_dialog.py:29
+msgid "Conversa"
+msgstr "Conversazione"
+
+#: globalPlugins/accesscription/ui/ask_dialog.py:257
+msgid "Conversa copiada"
+msgstr "Conversazione copiata"
+
+#: globalPlugins/accesscription/plugin.py:417
+msgid "Conversar sobre a seleção, a área de transferência ou a tela."
+msgstr "Conversazione sulla selezione, sugli appunti o sulla schermata."
+
+#: globalPlugins/accesscription/ui/result.py:54
+msgid "Copiar &diagnóstico"
+msgstr "Copia &diagnostica"
+
+#: globalPlugins/accesscription/ui/ask_dialog.py:82
+msgid "Copiar conversa"
+msgstr "Copia la conversazione"
+
+#: globalPlugins/accesscription/ui/settings.py:301
+msgid "Copiar o resultado para a área de transferência"
+msgstr "Copia il risultato negli appunti"
+
+#: globalPlugins/accesscription/plugin.py:1179
+msgid "Copie um texto para a área de transferência primeiro."
+msgstr "Prima copia un testo negli appunti."
+
+#: globalPlugins/accesscription/ui/rewrite_dialog.py:60
+msgid "Ctrl+Enter substitui o texto original; Alt+C copia; Esc cancela."
+msgstr "Ctrl+Invio sostituisce il testo originale; Alt+C copia; Esc annulla."
+
+#: globalPlugins/accesscription/ui/history_dialog.py:69
+msgid "Data"
+msgstr "Data"
+
+#: globalPlugins/accesscription/ui/settings.py:247
+msgid "Depois de ditar:"
+msgstr "Dopo la dettatura:"
+
+#: globalPlugins/accesscription/plugin.py:1921
+msgid "Descreve a janela atual com o AccessCription"
+msgstr "Descrive la finestra corrente con AccessCription"
+
+#: globalPlugins/accesscription/plugin.py:1925
+msgid "Descreve a tela inteira com o AccessCription"
+msgstr "Descrive l'intera schermata con AccessCription"
+
+#: globalPlugins/accesscription/plugin.py:1929
+msgid "Descreve a área de transferência com o AccessCription"
+msgstr "Descrive gli appunti con AccessCription"
+
+#: globalPlugins/accesscription/plugin.py:1965
+msgid "Descreve automaticamente o contexto atual com o AccessCription"
+msgstr "Descrive automaticamente il contesto corrente con AccessCription"
+
+#: globalPlugins/accesscription/plugin.py:1917
+msgid "Descreve o elemento em foco com o AccessCription"
+msgstr "Descrive l'elemento con focus con AccessCription"
+
+#: globalPlugins/accesscription/plugin.py:1969
+msgid "Descreve o objeto do navegador com o AccessCription"
+msgstr "Descrive l'oggetto navigatore con AccessCription"
+
+#: globalPlugins/accesscription/plugin.py:365
+msgid "Descrever"
+msgstr "Descrivi"
+
+#: globalPlugins/accesscription/plugin.py:356
+msgid "Descrever a janela atual"
+msgstr "Descrivi la finestra corrente"
+
+#: globalPlugins/accesscription/plugin.py:357
+msgid "Descrever a tela inteira"
+msgstr "Descrivi l'intera schermata"
+
+#: globalPlugins/accesscription/plugin.py:358
+msgid "Descrever a área de transferência"
+msgstr "Descrivi gli appunti"
+
+#: globalPlugins/accesscription/plugin.py:355
+msgid "Descrever o elemento em foco"
+msgstr "Descrivi l'elemento con focus"
+
+#: globalPlugins/accesscription/plugin.py:359
+msgid "Descrever o objeto do navegador"
+msgstr "Descrivi l'oggetto navigatore"
+
+#: globalPlugins/accesscription/ui/settings.py:227
+msgid "Descrição"
+msgstr "Descrizione"
+
+#: globalPlugins/accesscription/plugin.py:737
+msgid "Descrição cancelada."
+msgstr "Descrizione annullata."
+
+#: globalPlugins/accesscription/plugin.py:706
+msgid "Descrição pronta e copiada."
+msgstr "Descrizione pronta e copiata."
+
+#: globalPlugins/accesscription/plugin.py:830
+msgid "Deseja abrir Modelos e runtime local agora?"
+msgstr "Vuoi aprire ora Modelli e runtime locale?"
+
+#: globalPlugins/accesscription/core/errors.py:117
+msgid "Detalhes: {detail}"
+msgstr "Dettagli: {detail}"
+
+#: globalPlugins/accesscription/ui/result.py:240
+msgid "Diagnóstico copiado"
+msgstr "Diagnostica copiata"
+
+#: globalPlugins/accesscription/ui/palette.py:55
+msgid "Digite para filtrar as ações"
+msgstr "Digita per filtrare le azioni"
+
+#: globalPlugins/accesscription/ui/ask_dialog.py:225
+msgid "Digite uma pergunta."
+msgstr "Digita una domanda."
+
+#: globalPlugins/accesscription/plugin.py:1933
+msgid "Dita por voz com o AccessCription"
+msgstr "Detta a voce con AccessCription"
+
+#: globalPlugins/accesscription/plugin.py:1937
+msgid "Dita por voz e insere já traduzido com o AccessCription"
+msgstr "Detta a voce e inserisce il testo già tradotto con AccessCription"
+
+#: globalPlugins/accesscription/ui/settings.py:240
+msgid "Ditado"
+msgstr "Dettatura"
+
+#: globalPlugins/accesscription/plugin.py:294
+msgid "Ditar e &traduzir"
+msgstr "Dettare e &tradurre"
+
+#: globalPlugins/accesscription/plugin.py:392
+msgid "Ditar e traduzir"
+msgstr "Dettare e tradurre"
+
+#: globalPlugins/accesscription/plugin.py:393
+msgid "Ditar em um idioma e inserir já traduzido."
+msgstr "Detta in una lingua e inserisce il testo già tradotto."
+
+#: globalPlugins/accesscription/plugin.py:386
+msgid "Ditar por voz"
+msgstr "Dettatura vocale"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:319
+msgid "Download cancelado."
+msgstr "Download annullato."
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:318
+msgid "Download cancelado. Os arquivos parciais serão retomados."
+msgstr "Download annullato. I file parziali verranno ripresi."
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:315
+msgid "Downloads concluídos."
+msgstr "Download completati."
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:314
+msgid "Downloads concluídos. O runtime local já pode ser usado."
+msgstr "Download completati. Il runtime locale può già essere usato."
+
+#: globalPlugins/accesscription/ui/history_dialog.py:92
+msgid "E&xcluir"
+msgstr "&Elimina"
+
+#: globalPlugins/accesscription/ui/ask_dialog.py:72
+msgid "Enter envia a pergunta; Shift+Enter cria uma nova linha."
+msgstr "Invio invia la domanda; Maiusc+Invio crea una nuova riga."
+
+#: globalPlugins/accesscription/ui/result.py:173
+msgid "Erro"
+msgstr "Errore"
+
+#: globalPlugins/accesscription/plugin.py:817
+msgid "Erro em {name}"
+msgstr "Errore in {name}"
+
+#: globalPlugins/accesscription/ui/ask_dialog.py:186
+msgid "Erro: {message}"
+msgstr "Errore: {message}"
+
+#: globalPlugins/accesscription/ui/settings.py:233
+msgid "Este texto é a instrução enviada ao modelo ao descrever. Apague tudo e salve para voltar ao prompt padrão. A marca {language} é trocada pelo idioma da resposta."
+msgstr "Questo testo è l'istruzione inviata al modello durante la descrizione. Cancella tutto e salva per tornare al prompt predefinito. Il segnaposto {language} viene sostituito con la lingua della risposta."
+
+#: globalPlugins/accesscription/ui/history_dialog.py:288
+msgid "Excluir item"
+msgstr "Elimina elemento"
+
+#: globalPlugins/accesscription/ui/history_dialog.py:287
+msgid "Excluir “{title}” do histórico?"
+msgstr "Eliminare “{title}” dalla cronologia?"
+
+#: globalPlugins/accesscription/ui/history_dialog.py:275
+msgid "Exportar"
+msgstr "Esporta"
+
+#: globalPlugins/accesscription/ui/history_dialog.py:250
+msgid "Exportar item"
+msgstr "Esporta elemento"
+
+#: globalPlugins/accesscription/ui/settings.py:298
+msgid "Falar os resultados"
+msgstr "Leggi i risultati a voce"
+
+#: globalPlugins/accesscription/ui/ask_dialog.py:189
+msgid "Falha ao responder."
+msgstr "Impossibile rispondere."
+
+#: globalPlugins/accesscription/runtime/manager.py:262
+msgid "Faltam componentes do runtime local: {names}. Abra o menu AccessCription, Modelos e runtime local, e baixe os componentes."
+msgstr "Mancano componenti del runtime locale: {names}. Apri il menu AccessCription, Modelli e runtime locale, e scarica i componenti."
+
+#: globalPlugins/accesscription/ui/history_dialog.py:62
+msgid "Filtrar por título ou resumo"
+msgstr "Filtra per titolo o riepilogo"
+
+#: globalPlugins/accesscription/plugin.py:916
+msgid "Gravando para traduzir. Use o mesmo comando para parar."
+msgstr "Registrazione per la traduzione. Usa lo stesso comando per interromperla."
+
+#: globalPlugins/accesscription/plugin.py:918
+msgid "Gravando. Use o mesmo comando para parar."
+msgstr "Registrazione in corso. Usa lo stesso comando per interromperla."
+
+#: globalPlugins/accesscription/plugin.py:1690
+msgid "Histórico"
+msgstr "Cronologia"
+
+#: globalPlugins/accesscription/plugin.py:422
+msgid "Histórico…"
+msgstr "Cronologia…"
+
+#: globalPlugins/accesscription/ui/settings.py:285
+msgid "Idioma de destino da tradução:"
+msgstr "Lingua di destinazione della traduzione:"
+
+#: globalPlugins/accesscription/ui/settings.py:270
+msgid "Idioma de destino do ditado traduzido:"
+msgstr "Lingua di destinazione della dettatura tradotta:"
+
+#: globalPlugins/accesscription/ui/settings.py:280
+msgid "Idioma de origem da tradução:"
+msgstr "Lingua di origine della traduzione:"
+
+#: globalPlugins/accesscription/ui/settings.py:242
+msgid "Idioma do ditado:"
+msgstr "Lingua di dettatura:"
+
+#: globalPlugins/accesscription/ui/ask_dialog.py:48
+msgid "Imagem da tela"
+msgstr "Immagine della schermata"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:22
+msgid "Incompleto"
+msgstr "Incompleto"
+
+#: globalPlugins/accesscription/ui/settings.py:251
+msgid "Inserir direto no campo"
+msgstr "Inserisci direttamente nel campo"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:21
+msgid "Instalado"
+msgstr "Installato"
+
+#: globalPlugins/accesscription/ui/history_dialog.py:269
+msgid "Item exportado para {path}"
+msgstr "Elemento esportato in {path}"
+
+#: globalPlugins/accesscription/plugin.py:1701
+msgid "Item inserido."
+msgstr "Elemento inserito."
+
+#: globalPlugins/accesscription/ui/history_dialog.py:66
+msgid "Itens do histórico"
+msgstr "Elementi della cronologia"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:207
+msgid "Licença: {license}"
+msgstr "Licenza: {license}"
+
+#: globalPlugins/accesscription/ui/history_dialog.py:93
+msgid "Limpar &tudo…"
+msgstr "Cancella &tutto…"
+
+#: globalPlugins/accesscription/ui/history_dialog.py:302
+msgid "Limpar histórico"
+msgstr "Cancella cronologia"
+
+#: globalPlugins/accesscription/ui/settings.py:259
+msgid "Limpeza completa"
+msgstr "Pulizia completa"
+
+#: globalPlugins/accesscription/ui/settings.py:257
+msgid "Limpeza do texto ditado:"
+msgstr "Pulizia del testo dettato:"
+
+#: globalPlugins/accesscription/ui/settings.py:490
+#: globalPlugins/accesscription/ui/settings.py:500
+msgid "Log"
+msgstr "Log"
+
+#: globalPlugins/accesscription/ui/history_dialog.py:252
+msgid "Markdown (*.md)|*.md|Texto (*.txt)|*.txt|JSON (*.json)|*.json"
+msgstr "Markdown (*.md)|*.md|Testo (*.txt)|*.txt|JSON (*.json)|*.json"
+
+#: globalPlugins/accesscription/core/errors.py:152
+msgid "Memória insuficiente para carregar o modelo. Feche outros aplicativos ou escolha um modelo menor."
+msgstr "Memoria insufficiente per caricare il modello. Chiudi altre applicazioni oppure scegli un modello più piccolo."
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:184
+msgid "Modelo com visão"
+msgstr "Modello con visione"
+
+#: globalPlugins/accesscription/ui/settings.py:203
+msgid "Modelo de descrição:"
+msgstr "Modello di descrizione:"
+
+#: globalPlugins/accesscription/ui/settings.py:201
+msgid "Modelo de ditado:"
+msgstr "Modello di dettatura:"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:186
+msgid "Modelo de fala"
+msgstr "Modello vocale"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:185
+msgid "Modelo de texto"
+msgstr "Modello di testo"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:421
+msgid "Modelos e runtime local"
+msgstr "Modelli e runtime locale"
+
+#: globalPlugins/accesscription/plugin.py:432
+msgid "Modelos e runtime local…"
+msgstr "Modelli e runtime locale…"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:396
+msgid "Modelos funcionando no {where}."
+msgstr "Modelli funzionanti su {where}."
+
+#: globalPlugins/accesscription/ui/settings.py:194
+msgid "Modelos offline"
+msgstr "Modelli offline"
+
+#: globalPlugins/accesscription/plugin.py:1860
+msgid "Modelos parados e memória liberada."
+msgstr "Modelli arrestati e memoria liberata."
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:416
+msgid "Modelos parados. Eles acordam sozinhos no próximo uso."
+msgstr "Modelli arrestati. Si riavviano da soli al prossimo utilizzo."
+
+#: globalPlugins/accesscription/ui/settings.py:299
+msgid "Mostrar janela com o resultado"
+msgstr "Mostra la finestra con il risultato"
+
+#: globalPlugins/accesscription/ui/settings.py:250
+msgid "Mostrar o texto para revisar antes de inserir"
+msgstr "Mostra il testo da controllare prima dell'inserimento"
+
+#: globalPlugins/accesscription/plugin.py:1436
+msgid "Nada foi reescrito."
+msgstr "Non è stato riscritto nulla."
+
+#: globalPlugins/accesscription/plugin.py:1107
+msgid "Nada foi transcrito."
+msgstr "Non è stato trascritto nulla."
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:244
+msgid "Nada para baixar na seleção."
+msgstr "Nessun elemento da scaricare nella selezione."
+
+#: globalPlugins/accesscription/plugin.py:1764
+msgid "Nada para repetir ainda."
+msgstr "Ancora nulla da ripetere."
+
+#: globalPlugins/accesscription/runtime/manager.py:342
+msgid "Nenhum modelo de transcrição está no catálogo."
+msgstr "Nessun modello di trascrizione è nel catalogo."
+
+#: globalPlugins/accesscription/runtime/manager.py:317
+msgid "Nenhum modelo local está disponível no catálogo."
+msgstr "Nessun modello locale è disponibile nel catalogo."
+
+#: globalPlugins/accesscription/ui/palette.py:121
+msgid "Nenhuma ação corresponde à busca."
+msgstr "Nessuna azione corrisponde alla ricerca."
+
+#: globalPlugins/accesscription/plugin.py:1885
+msgid "Nenhuma descrição em andamento."
+msgstr "Nessuna descrizione in corso."
+
+#: globalPlugins/accesscription/plugin.py:1682
+msgid "Nenhuma pergunta em andamento."
+msgstr "Nessuna domanda in corso."
+
+#: globalPlugins/accesscription/plugin.py:1676
+msgid "Nova conversa."
+msgstr "Nuova conversazione."
+
+#: globalPlugins/accesscription/ui/history_dialog.py:220
+msgid "Novo título:"
+msgstr "Nuovo titolo:"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:23
+msgid "Não baixado"
+msgstr "Non scaricato"
+
+#: globalPlugins/accesscription/plugin.py:469
+msgid "Não foi possível abrir a paleta. Veja o log do NVDA."
+msgstr "Impossibile aprire la palette dei comandi. Controlla il log di NVDA."
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:366
+#: globalPlugins/accesscription/ui/settings.py:477
+msgid "Não foi possível abrir a pasta: {path}"
+msgstr "Impossibile aprire la cartella: {path}"
+
+#: globalPlugins/accesscription/plugin.py:269
+msgid "Não foi possível abrir as configurações do AccessCription."
+msgstr "Impossibile aprire le impostazioni di AccessCription."
+
+#: globalPlugins/accesscription/plugin.py:281
+msgid "Não foi possível abrir o gerenciador de modelos locais."
+msgstr "Impossibile aprire il gestore dei modelli locali."
+
+#: globalPlugins/accesscription/ui/settings.py:499
+msgid "Não foi possível abrir o log: {path}"
+msgstr "Impossibile aprire il log: {path}"
+
+#: globalPlugins/accesscription/core/errors.py:163
+msgid "Não foi possível acessar este conteúdo. Telas seguras, UAC e alguns aplicativos protegidos não permitem captura."
+msgstr "Impossibile accedere a questo contenuto. Schermate sicure, UAC e alcune applicazioni protette non consentono la cattura."
+
+#: globalPlugins/accesscription/core/errors.py:161
+msgid "Não foi possível capturar a imagem ou o conteúdo da tela."
+msgstr "Impossibile catturare l'immagine o il contenuto della schermata."
+
+#: globalPlugins/accesscription/ui/history_dialog.py:274
+msgid "Não foi possível exportar: {detail}"
+msgstr "Impossibile esportare: {detail}"
+
+#: globalPlugins/accesscription/core/errors.py:131
+msgid "Não foi possível falar com o runtime local do AccessCription. Tente de novo; se continuar, reinicie o NVDA."
+msgstr "Impossibile comunicare con il runtime locale di AccessCription. Riprova; se il problema continua, riavvia NVDA."
+
+#: globalPlugins/accesscription/core/errors.py:156
+msgid "Não foi possível gravar ou transcrever o áudio. Verifique se o microfone padrão do Windows está ligado, se os aplicativos de área de trabalho têm permissão para usá-lo e se outro programa não o está usando."
+msgstr "Impossibile registrare o trascrivere l'audio. Controlla che il microfono predefinito di Windows sia attivo, che le applicazioni desktop abbiano il permesso di usarlo e che nessun altro programma lo stia usando."
+
+#: globalPlugins/accesscription/runtime/manager.py:479
+msgid "Não foi possível iniciar {name}: {detail}"
+msgstr "Impossibile avviare {name}: {detail}"
+
+#: globalPlugins/accesscription/plugin.py:1760
+msgid "Não foi possível inserir automaticamente; o texto está na área de transferência."
+msgstr "Impossibile inserire automaticamente; il testo è negli appunti."
+
+#: globalPlugins/accesscription/plugin.py:1136
+#: globalPlugins/accesscription/plugin.py:1162
+#: globalPlugins/accesscription/plugin.py:1705
+msgid "Não foi possível inserir; o texto está na área de transferência."
+msgstr "Impossibile inserire; il testo è negli appunti."
+
+#: globalPlugins/accesscription/plugin.py:1848
+msgid "Não foi possível parar os modelos. Veja o log."
+msgstr "Impossibile arrestare i modelli. Controlla il log."
+
+#: globalPlugins/accesscription/plugin.py:1446
+msgid "Não foi possível substituir; o texto reescrito está na área de transferência."
+msgstr "Impossibile sostituire; il testo riscritto è negli appunti."
+
+#: globalPlugins/accesscription/ui/settings.py:319
+msgid "Nível de detalhe do log:"
+msgstr "Livello di dettaglio del log:"
+
+#: globalPlugins/accesscription/core/errors.py:154
+msgid "O download não foi concluído. Verifique o espaço em disco e a conexão; o AccessCription tenta retomar."
+msgstr "Il download non è stato completato. Controlla lo spazio su disco e la connessione; AccessCription proverà a riprenderlo."
+
+#: globalPlugins/accesscription/plugin.py:1688
+msgid "O histórico está desativado ou o modo privacidade está ativo."
+msgstr "La cronologia è disattivata oppure la modalità privacy è attiva."
+
+#: globalPlugins/accesscription/ui/settings.py:489
+msgid "O log ainda não existe nesta sessão."
+msgstr "Il log non esiste ancora in questa sessione."
+
+#: globalPlugins/accesscription/runtime/manager.py:667
+msgid "O modelo de transcrição demorou mais de {seconds} segundos para carregar."
+msgstr "Il modello di trascrizione ha impiegato più di {seconds} secondi per caricarsi."
+
+#: globalPlugins/accesscription/runtime/manager.py:321
+msgid "O modelo local configurado não aceita imagens. Baixe o modelo de visão Qwen2.5-VL em Modelos e runtime local."
+msgstr "Il modello locale configurato non accetta immagini. Scarica il modello di visione Qwen2.5-VL in Modelli e runtime locale."
+
+#: globalPlugins/accesscription/core/errors.py:135
+msgid "O modelo local demorou demais para responder. Tente de novo ou aumente o tempo limite nas configurações avançadas."
+msgstr "Il modello locale ha impiegato troppo tempo per rispondere. Riprova oppure aumenta il tempo limite nelle impostazioni avanzate."
+
+#: globalPlugins/accesscription/runtime/manager.py:643
+msgid "O modelo local demorou mais de {seconds} segundos para carregar."
+msgstr "Il modello locale ha impiegato più di {seconds} secondi per caricarsi."
+
+#: globalPlugins/accesscription/plugin.py:1518
+msgid "O modelo local escolhido não aceita imagens; o contexto foi enviado só como texto."
+msgstr "Il modello locale scelto non accetta immagini; il contesto è stato inviato solo come testo."
+
+#: globalPlugins/accesscription/core/errors.py:141
+msgid "O modelo local não está disponível ou não aceita este conteúdo (por exemplo, uma imagem em um modelo só de texto)."
+msgstr "Il modello locale non è disponibile oppure non accetta questo contenuto (ad esempio, un'immagine in un modello di solo testo)."
+
+#: globalPlugins/accesscription/core/errors.py:145
+msgid "O modelo local não retornou conteúdo."
+msgstr "Il modello locale non ha restituito alcun contenuto."
+
+#: globalPlugins/accesscription/runtime/manager.py:286
+msgid "O modelo local {name} não aceita imagens. Escolha o modelo de visão Qwen2.5-VL nas configurações do AccessCription."
+msgstr "Il modello locale {name} non accetta immagini. Scegli il modello di visione Qwen2.5-VL nelle impostazioni di AccessCription."
+
+#: globalPlugins/accesscription/ui/palette.py:50
+msgid "O que você quer fazer?"
+msgstr "Cosa vuoi fare?"
+
+#: globalPlugins/accesscription/core/errors.py:147
+msgid "O runtime local do AccessCription não está disponível ou não iniciou. Abra o menu AccessCription, Modelos e runtime local, para baixar os componentes."
+msgstr "Il runtime locale di AccessCription non è disponibile oppure non si è avviato. Apri il menu AccessCription, Modelli e runtime locale, per scaricare i componenti."
+
+#: globalPlugins/accesscription/runtime/manager.py:492
+msgid "O runtime local encerrou ao iniciar. Detalhes no log: {path}"
+msgstr "Il runtime locale si è chiuso all'avvio. Dettagli nel log: {path}"
+
+#: globalPlugins/accesscription/core/errors.py:139
+msgid "O runtime local teve um problema. Tente de novo em alguns instantes."
+msgstr "Il runtime locale ha riscontrato un problema. Riprova tra qualche istante."
+
+#: globalPlugins/accesscription/runtime/manager.py:629
+msgid "O servidor local de texto encerrou durante a inicialização."
+msgstr "Il server locale di testo si è chiuso durante l'avvio."
+
+#: globalPlugins/accesscription/runtime/manager.py:397
+#: globalPlugins/accesscription/runtime/manager.py:406
+msgid "O servidor local de texto não está em execução. Tente novamente."
+msgstr "Il server locale di testo non è in esecuzione. Riprova."
+
+#: globalPlugins/accesscription/runtime/manager.py:655
+msgid "O servidor local de transcrição encerrou durante a inicialização."
+msgstr "Il server locale di trascrizione si è chiuso durante l'avvio."
+
+#: globalPlugins/accesscription/core/errors.py:166
+msgid "Ocorreu um erro interno no AccessCription."
+msgstr "Si è verificato un errore interno in AccessCription."
+
+#: globalPlugins/accesscription/core/errors.py:165
+msgid "Operação cancelada."
+msgstr "Operazione annullata."
+
+#: globalPlugins/accesscription/ui/history_dialog.py:70
+msgid "Origem"
+msgstr "Origine"
+
+#: globalPlugins/accesscription/plugin.py:1864
+msgid "Os modelos já estavam parados."
+msgstr "I modelli erano già arrestati."
+
+#: globalPlugins/accesscription/runtime/manager.py:308
+msgid "Para descrever telas, instale o modelo de visão Qwen2.5-VL e o projetor. O arquivo personalizado {name} não tem projetor de visão."
+msgstr "Per descrivere le schermate, installa il modello di visione Qwen2.5-VL e il proiettore. Il file personalizzato {name} non ha un proiettore di visione."
+
+#: globalPlugins/accesscription/plugin.py:1982
+msgid "Para os modelos do AccessCription e libera a memória, cancelando a tarefa em andamento"
+msgstr "Arresta i modelli di AccessCription e libera la memoria, annullando l'attività in corso"
+
+#: globalPlugins/accesscription/plugin.py:438
+msgid "Para os modelos locais e libera a memória, cancelando qualquer tarefa ou gravação em andamento; eles acordam sozinhos no próximo uso."
+msgstr "Arresta i modelli locali e libera la memoria, annullando qualsiasi attività o registrazione in corso; si riavviano da soli al prossimo utilizzo."
+
+#: globalPlugins/accesscription/plugin.py:1839
+msgid "Parando os modelos…"
+msgstr "Arresto dei modelli in corso…"
+
+#: globalPlugins/accesscription/plugin.py:437
+msgid "Parar os modelos e liberar memória"
+msgstr "Arresta i modelli e libera la memoria"
+
+#: globalPlugins/accesscription/ui/settings.py:478
+msgid "Pasta de dados"
+msgstr "Cartella dei dati"
+
+#: globalPlugins/accesscription/ui/settings.py:456
+msgid "Pasta de dados: {path}"
+msgstr "Cartella dei dati: {path}"
+
+#: globalPlugins/accesscription/plugin.py:1953
+msgid "Pergunta sobre o conteúdo com o AccessCription"
+msgstr "Fa domande sul contenuto con AccessCription"
+
+#: globalPlugins/accesscription/plugin.py:416
+msgid "Perguntar sobre conteúdo"
+msgstr "Chiedi sul contenuto"
+
+#: globalPlugins/accesscription/ui/settings.py:211
+msgid "Placa de vídeo (GPU)"
+msgstr "Scheda video (GPU)"
+
+#: globalPlugins/accesscription/plugin.py:551
+msgid "Preparando a descrição…"
+msgstr "Preparazione della descrizione…"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:261
+msgid "Preparando o download…"
+msgstr "Preparazione del download…"
+
+#: globalPlugins/accesscription/ui/settings.py:206
+msgid "Processamento dos modelos:"
+msgstr "Elaborazione dei modelli:"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:74
+msgid "Progresso do download"
+msgstr "Avanzamento del download"
+
+#: globalPlugins/accesscription/ui/settings.py:229
+msgid "Prompt de descrição (como você quer as descrições):"
+msgstr "Prompt di descrizione (come vuoi le descrizioni):"
+
+#: globalPlugins/accesscription/ui/history_dialog.py:78
+msgid "Prévia do item"
+msgstr "Anteprima dell'elemento"
+
+#: globalPlugins/accesscription/runtime/catalog.py:168
+msgid "Qwen2.5 3B Instruct (Q4_K_M, só texto)"
+msgstr "Qwen2.5 3B Instruct (Q4_K_M, solo testo)"
+
+#: globalPlugins/accesscription/runtime/catalog.py:154
+msgid "Qwen2.5-VL 3B — projetor de visão"
+msgstr "Qwen2.5-VL 3B — proiettore di visione"
+
+#: globalPlugins/accesscription/plugin.py:1949
+msgid "Reescreve o texto selecionado com o AccessCription"
+msgstr "Riscrive il testo selezionato con AccessCription"
+
+#: globalPlugins/accesscription/plugin.py:1372
+msgid "Reescrevendo…"
+msgstr "Riscrittura in corso…"
+
+#: globalPlugins/accesscription/plugin.py:411
+msgid "Reescrever a seleção ou a área de transferência."
+msgstr "Riscrive la selezione o gli appunti."
+
+#: globalPlugins/accesscription/plugin.py:410
+msgid "Reescrever texto"
+msgstr "Riscrivi il testo"
+
+#: globalPlugins/accesscription/plugin.py:1323
+#: globalPlugins/accesscription/plugin.py:1420
+#: globalPlugins/accesscription/plugin.py:1409
+msgid "Reescrita cancelada."
+msgstr "Riscrittura annullata."
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:346
+msgid "Remover {count} componente(s) do disco? Modelos e runtimes serão baixados de novo se precisar."
+msgstr "Rimuovere {count} componente/i dal disco? Se necessario, modelli e runtime verranno scaricati di nuovo."
+
+#: globalPlugins/accesscription/ui/history_dialog.py:221
+msgid "Renomear item"
+msgstr "Rinomina elemento"
+
+#: globalPlugins/accesscription/plugin.py:1639
+#: globalPlugins/accesscription/plugin.py:1617
+msgid "Resposta cancelada."
+msgstr "Risposta annullata."
+
+#: globalPlugins/accesscription/ui/settings.py:507
+msgid "Restaurar as configurações do AccessCription para os padrões? Os modelos baixados e o histórico não serão apagados."
+msgstr "Ripristinare le impostazioni di AccessCription ai valori predefiniti? I modelli scaricati e la cronologia non verranno cancellati."
+
+#: globalPlugins/accesscription/ui/settings.py:508
+msgid "Restaurar padrões"
+msgstr "Ripristina i valori predefiniti"
+
+#: globalPlugins/accesscription/ui/result.py:45
+msgid "Resultado"
+msgstr "Risultato"
+
+#: globalPlugins/accesscription/ui/settings.py:297
+msgid "Resultados"
+msgstr "Risultati"
+
+#: globalPlugins/accesscription/ui/dictate_dialog.py:42
+msgid "Revise o texto. Enter insere no campo anterior; Shift+Enter cria uma nova linha; Esc cancela."
+msgstr "Controlla il testo. Invio lo inserisce nel campo precedente; Maiusc+Invio crea una nuova riga; Esc annulla."
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:182
+msgid "Runtime de texto"
+msgstr "Runtime di testo"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:183
+msgid "Runtime de áudio"
+msgstr "Runtime audio"
+
+#: globalPlugins/accesscription/plugin.py:1336
+msgid "Selecione um texto ou copie algo para a área de transferência."
+msgstr "Seleziona un testo oppure copia qualcosa negli appunti."
+
+#: globalPlugins/accesscription/plugin.py:1182
+msgid "Selecione um texto primeiro."
+msgstr "Prima seleziona un testo."
+
+#: globalPlugins/accesscription/ui/ask_dialog.py:45
+msgid "Seleção"
+msgstr "Selezione"
+
+#: globalPlugins/accesscription/plugin.py:1719
+msgid "Sem contexto anexado"
+msgstr "Nessun contesto allegato"
+
+#: globalPlugins/accesscription/plugin.py:597
+msgid "Sem imagem copiada; descrevendo a janela atual…"
+msgstr "Nessuna immagine copiata; descrizione della finestra corrente in corso…"
+
+#: globalPlugins/accesscription/ui/settings.py:259
+msgid "Sem limpeza"
+msgstr "Nessuna pulizia"
+
+#: globalPlugins/accesscription/ui/settings.py:317
+msgid "Sistema"
+msgstr "Sistema"
+
+#: globalPlugins/accesscription/ui/settings.py:252
+msgid "Somente copiar para a área de transferência"
+msgstr "Copia soltanto negli appunti"
+
+#: globalPlugins/accesscription/ui/settings.py:259
+msgid "Somente pontuação"
+msgstr "Solo punteggiatura"
+
+#: globalPlugins/accesscription/ui/settings.py:210
+msgid "Somente processador (CPU)"
+msgstr "Solo processore (CPU)"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:66
+msgid "Status"
+msgstr "Stato"
+
+#: globalPlugins/accesscription/ui/ask_dialog.py:67
+msgid "Sua pergunta"
+msgstr "La tua domanda"
+
+#: globalPlugins/accesscription/ui/ask_dialog.py:59
+msgid "Sua pergunta:"
+msgstr "La tua domanda:"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:65
+msgid "Tamanho"
+msgstr "Dimensione"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:218
+msgid "Também instala: {names}"
+msgstr "Installa anche: {names}"
+
+#: globalPlugins/accesscription/plugin.py:1862
+msgid "Tarefa cancelada."
+msgstr "Attività annullata."
+
+#: globalPlugins/accesscription/ui/ask_dialog.py:47
+msgid "Tela e árvore de acessibilidade"
+msgstr "Schermata e albero di accessibilità"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:377
+msgid "Testando os modelos, pode demorar um pouco…"
+msgstr "Test dei modelli in corso, potrebbe richiedere un po' di tempo…"
+
+#: globalPlugins/accesscription/ui/history_dialog.py:29
+msgid "Texto"
+msgstr "Testo"
+
+#: globalPlugins/accesscription/ui/dictate_dialog.py:98
+#: globalPlugins/accesscription/ui/result.py:205
+msgid "Texto copiado"
+msgstr "Testo copiato"
+
+#: globalPlugins/accesscription/plugin.py:1755
+msgid "Texto copiado; não há um campo anterior para inserir."
+msgstr "Testo copiato; non c'è un campo precedente in cui inserirlo."
+
+#: globalPlugins/accesscription/ui/dictate_dialog.py:54
+msgid "Texto ditado"
+msgstr "Testo dettato"
+
+#: globalPlugins/accesscription/plugin.py:1126
+msgid "Texto ditado copiado para a área de transferência."
+msgstr "Testo dettato copiato negli appunti."
+
+#: globalPlugins/accesscription/plugin.py:1132
+#: globalPlugins/accesscription/plugin.py:1158
+msgid "Texto ditado inserido."
+msgstr "Testo dettato inserito."
+
+#: globalPlugins/accesscription/ui/rewrite_dialog.py:45
+msgid "Texto original"
+msgstr "Testo originale"
+
+#: globalPlugins/accesscription/ui/rewrite_dialog.py:38
+msgid "Texto original:"
+msgstr "Testo originale:"
+
+#: globalPlugins/accesscription/ui/rewrite_dialog.py:55
+msgid "Texto reescrito"
+msgstr "Testo riscritto"
+
+#: globalPlugins/accesscription/ui/rewrite_dialog.py:48
+msgid "Texto reescrito (editável):"
+msgstr "Testo riscritto (modificabile):"
+
+#: globalPlugins/accesscription/plugin.py:1441
+msgid "Texto reescrito."
+msgstr "Testo riscritto."
+
+#: globalPlugins/accesscription/plugin.py:1142
+msgid "Texto transcrito. Revise e pressione Enter para inserir."
+msgstr "Testo trascritto. Controllalo e premi Invio per inserirlo."
+
+#: globalPlugins/accesscription/ui/history_dialog.py:53
+msgid "Textos e conversas salvos neste computador, cifrados com a sua conta do Windows."
+msgstr "Testi e conversazioni salvati su questo computer, cifrati con il tuo account Windows."
+
+#: globalPlugins/accesscription/ui/history_dialog.py:68
+#: globalPlugins/accesscription/ui/runtime_dialog.py:64
+msgid "Tipo"
+msgstr "Tipo"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:236
+msgid "Todos os componentes recomendados já estão instalados."
+msgstr "Tutti i componenti consigliati sono già installati."
+
+#: globalPlugins/accesscription/plugin.py:1945
+msgid "Traduz o texto da área de transferência com o AccessCription"
+msgstr "Traduce il testo degli appunti con AccessCription"
+
+#: globalPlugins/accesscription/plugin.py:1941
+msgid "Traduz o texto selecionado com o AccessCription"
+msgstr "Traduce il testo selezionato con AccessCription"
+
+#: globalPlugins/accesscription/plugin.py:1237
+msgid "Traduzindo…"
+msgstr "Traduzione in corso…"
+
+#: globalPlugins/accesscription/plugin.py:398
+msgid "Traduzir a seleção"
+msgstr "Traduci la selezione"
+
+#: globalPlugins/accesscription/plugin.py:297
+msgid "Traduzir a área de &transferência"
+msgstr "Traduci gli &appunti"
+
+#: globalPlugins/accesscription/plugin.py:404
+msgid "Traduzir a área de transferência"
+msgstr "Traduci gli appunti"
+
+#: globalPlugins/accesscription/plugin.py:405
+msgid "Traduzir o texto copiado, neste computador."
+msgstr "Traduce il testo copiato, su questo computer."
+
+#: globalPlugins/accesscription/plugin.py:399
+msgid "Traduzir o texto selecionado, neste computador."
+msgstr "Traduce il testo selezionato, su questo computer."
+
+#: globalPlugins/accesscription/ui/settings.py:275
+msgid "Tradução"
+msgstr "Traduzione"
+
+#: globalPlugins/accesscription/plugin.py:1175
+#: globalPlugins/accesscription/plugin.py:1306
+#: globalPlugins/accesscription/plugin.py:1297
+msgid "Tradução cancelada."
+msgstr "Traduzione annullata."
+
+#: globalPlugins/accesscription/plugin.py:1289
+msgid "Tradução pronta e copiada."
+msgstr "Traduzione pronta e copiata."
+
+#: globalPlugins/accesscription/plugin.py:942
+msgid "Transcrevendo e traduzindo…"
+msgstr "Trascrizione e traduzione in corso…"
+
+#: globalPlugins/accesscription/plugin.py:942
+msgid "Transcrevendo…"
+msgstr "Trascrizione in corso…"
+
+#: globalPlugins/accesscription/plugin.py:387
+msgid "Transcrever a fala e inserir o texto."
+msgstr "Trascrive la voce e inserisce il testo."
+
+#: globalPlugins/accesscription/plugin.py:891
+#: globalPlugins/accesscription/plugin.py:1092
+msgid "Transcrição cancelada."
+msgstr "Trascrizione annullata."
+
+#: globalPlugins/accesscription/ui/settings.py:196
+msgid "Tudo roda neste computador, sem enviar nada para a internet. Baixe os modelos uma vez para usar o AccessCription."
+msgstr "Tutto funziona su questo computer, senza inviare nulla a Internet. Scarica i modelli una volta per usare AccessCription."
+
+#: globalPlugins/accesscription/ui/history_dialog.py:67
+msgid "Título"
+msgstr "Titolo"
+
+#: globalPlugins/accesscription/ui/palette.py:151
+msgid "Use as setas para escolher uma ação, digite para filtrar, Enter executa e Esc fecha. O atalho NVDA+Alt+Espaço abre esta paleta. Outros atalhos podem ser definidos em NVDA, Preferências, Gestos de entrada, AccessCription."
+msgstr "Usa le frecce per scegliere un'azione, digita per filtrare, Invio esegue ed Esc chiude. La scorciatoia NVDA+Alt+Spazio apre questa palette dei comandi. Altre scorciatoie possono essere definite in NVDA, Preferenze, Gesti di immissione, AccessCription."
+
+#: globalPlugins/accesscription/ui/settings.py:305
+msgid "Vale para descrição, tradução, reescrita e pergunta. Se falar e mostrar estiverem desligados, o resultado é copiado para a área de transferência para não se perder. Ao descrever uma imagem copiada, copiar o resultado substitui a imagem na área de transferência. Bipar enquanto trabalha emite um bipe curto a cada 2 segundos enquanto uma tarefa roda, para saber que ela não travou; tarefas rápidas não bipam."
+msgstr "Vale per descrizione, traduzione, riscrittura e domande. Se la lettura a voce e la finestra sono disattivate, il risultato viene copiato negli appunti per non perderlo. Quando descrivi un'immagine copiata, copiare il risultato sostituisce l'immagine negli appunti. Il segnale acustico durante il lavoro emette un breve segnale ogni 2 secondi mentre un'attività è in corso, per indicare che non si è bloccata; le attività rapide non emettono segnali."
+
+#: globalPlugins/accesscription/plugin.py:423
+msgid "Ver textos e conversas salvos neste computador."
+msgstr "Visualizza testi e conversazioni salvati su questo computer."
+
+#: globalPlugins/accesscription/ui/settings.py:265
+msgid "Vocabulário do ditado (nomes próprios, separados por vírgula):"
+msgstr "Vocabolario della dettatura (nomi propri, separati da virgola):"
+
+#: globalPlugins/accesscription/runtime/catalog.py:193
+msgid "Whisper Base (multilíngue)"
+msgstr "Whisper Base (multilingue)"
+
+#: globalPlugins/accesscription/runtime/catalog.py:204
+msgid "Whisper Small (multilíngue)"
+msgstr "Whisper Small (multilingue)"
+
+#: globalPlugins/accesscription/runtime/catalog.py:182
+msgid "Whisper Tiny (multilíngue)"
+msgstr "Whisper Tiny (multilingue)"
+
+#: globalPlugins/accesscription/providers/openai_compat.py:81
+msgid "a URL do runtime local deve começar com http://"
+msgstr "l'URL del runtime locale deve iniziare con http://"
+
+#: globalPlugins/accesscription/plugin.py:1717
+msgid "imagem"
+msgstr "immagine"
+
+#: globalPlugins/accesscription/ui/settings.py:347
+msgid "mais preciso, recomendado para português"
+msgstr "più preciso, consigliato per il portoghese"
+
+#: globalPlugins/accesscription/providers/openai_compat.py:87
+msgid "o runtime só pode ser acessado neste computador (localhost/127.0.0.1)"
+msgstr "il runtime è accessibile solo su questo computer (localhost/127.0.0.1)"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:395
+msgid "placa de vídeo"
+msgstr "scheda video"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:395
+msgid "processador"
+msgstr "processore"
+
+#: globalPlugins/accesscription/ui/runtime_dialog.py:321
+#: globalPlugins/accesscription/ui/runtime_dialog.py:410
+#: globalPlugins/accesscription/ui/runtime_dialog.py:358
+msgid "runtime local"
+msgstr "runtime locale"
+
+#: globalPlugins/accesscription/plugin.py:1711
+msgid "seleção"
+msgstr "selezione"
+
+#: globalPlugins/accesscription/plugin.py:1715
+msgid "tela"
+msgstr "schermata"
+
+#: globalPlugins/accesscription/ui/ask_dialog.py:46
+msgid "Área de transferência"
+msgstr "Appunti"
+
+#: globalPlugins/accesscription/plugin.py:595
+msgid "Área de transferência com texto; descrevendo o texto copiado…"
+msgstr "Appunti con testo; descrizione del testo copiato in corso…"
+
+#: globalPlugins/accesscription/plugin.py:1713
+msgid "área de transferência"
+msgstr "appunti"
+
+#: globalPlugins/accesscription/plugin.py (0.4.16)
+msgid "Traduzir o último texto falado"
+msgstr "Traduci l'ultimo testo pronunciato"
+
+#: globalPlugins/accesscription/plugin.py (0.4.16)
+msgid "Traduzir o último texto &falado"
+msgstr "Traduci l'ultimo testo &pronunciato"
+
+#: globalPlugins/accesscription/plugin.py (0.4.16)
+msgid "Traduzir o último texto falado pelo NVDA, neste computador."
+msgstr "Traduci l'ultimo testo pronunciato da NVDA, su questo computer."
+
+#: globalPlugins/accesscription/plugin.py (0.4.16)
+msgid "Traduz o último texto falado pelo NVDA com o AccessCription"
+msgstr "Traduce l'ultimo testo pronunciato da NVDA con AccessCription"
+
+#: globalPlugins/accesscription/plugin.py (0.4.16)
+msgid "Ainda não há texto falado para traduzir. Ouça algo com o NVDA e tente de novo."
+msgstr "Non c'è ancora testo pronunciato da tradurre. Ascolta qualcosa con NVDA e riprova."
+
+#: globalPlugins/accesscription/plugin.py (0.4.16)
+msgid "Traduzir o último texto falado: traduz a última coisa que o NVDA falou, entre os idiomas de tradução das configurações. Só o último texto fica guardado, na memória, e a fala do próprio AccessCription não entra nessa captura."
+msgstr "Traduci l'ultimo testo pronunciato: traduce l'ultima cosa detta da NVDA, tra le lingue di traduzione delle impostazioni. Solo l'ultimo testo viene conservato, in memoria, e la voce di AccessCription non entra mai in questa cattura."
+
+#: globalPlugins/accesscription/plugin.py (0.4.18)
+msgid "Perguntar sobre a última imagem"
+msgstr "Chiedi sull'ultima immagine"
+
+#: globalPlugins/accesscription/plugin.py (0.4.18)
+msgid "Perguntar sobre a última &imagem"
+msgstr "Chiedi sull'ultima &immagine"
+
+#: globalPlugins/accesscription/plugin.py (0.4.18)
+msgid "Fazer perguntas sobre a última imagem descrita, sem descrever de novo."
+msgstr "Fai domande sull'ultima immagine descritta, senza descriverla di nuovo."
+
+#: globalPlugins/accesscription/plugin.py (0.4.18)
+msgid "Pergunta sobre a última imagem descrita com o AccessCription"
+msgstr "Chiede sull'ultima immagine descritta con AccessCription"
+
+#: globalPlugins/accesscription/plugin.py (0.4.18)
+msgid "Ainda não há imagem descrita. Descreva uma imagem primeiro e depois pergunte sobre ela."
+msgstr "Non c'è ancora nessuna immagine descritta. Descrivi prima un'immagine, poi fai una domanda su di essa."
+
+#: globalPlugins/accesscription/plugin.py (0.4.18)
+msgid "Não foi possível abrir a pergunta sobre a imagem."
+msgstr "Non è stato possibile aprire la domanda sull'immagine."
+
+#: globalPlugins/accesscription/plugin.py (0.4.18)
+msgid "AccessCription — Perguntar sobre a última imagem"
+msgstr "AccessCription — Chiedi sull'ultima immagine"
+
+#: globalPlugins/accesscription/plugin.py (0.4.18)
+msgid "AccessCription — Pergunta sobre a imagem"
+msgstr "AccessCription — Domanda sull'immagine"
+
+#: globalPlugins/accesscription/plugin.py (0.4.18)
+msgid "Descrição anterior:"
+msgstr "Descrizione precedente:"
+
+#: globalPlugins/accesscription/plugin.py (0.4.18)
+msgid "Descrição anterior"
+msgstr "Descrizione precedente"
+
+#: globalPlugins/accesscription/plugin.py (0.4.18)
+msgid "Sua pergunta sobre a imagem:"
+msgstr "La tua domanda sull'immagine:"
+
+#: globalPlugins/accesscription/plugin.py (0.4.18)
+msgid "Sua pergunta sobre a imagem"
+msgstr "La tua domanda sull'immagine"
+
+#: globalPlugins/accesscription/plugin.py (0.4.18)
+msgid "&Ditar a pergunta"
+msgstr "&Detta la domanda"
+
+#: globalPlugins/accesscription/plugin.py (0.4.18)
+msgid "&Parar a gravação"
+msgstr "&Ferma la registrazione"
+
+#: globalPlugins/accesscription/plugin.py (0.4.18)
+msgid "Gravando a pergunta. Ative o botão de novo para parar."
+msgstr "Registrazione della domanda. Attiva di nuovo il pulsante per fermare."
+
+#: globalPlugins/accesscription/plugin.py (0.4.18)
+msgid "Transcrevendo a pergunta…"
+msgstr "Trascrizione della domanda…"
+
+#: globalPlugins/accesscription/plugin.py (0.4.18)
+msgid "Perguntando…"
+msgstr "Domanda in corso…"
+
+#: globalPlugins/accesscription/plugin.py (0.4.18)
+msgid "Pergunta sobre a imagem cancelada."
+msgstr "Domanda sull'immagine annullata."
+
+#: globalPlugins/accesscription/plugin.py (0.4.18)
+msgid "Resposta pronta e copiada."
+msgstr "Risposta pronta e copiata."
+
+#: globalPlugins/accesscription/plugin.py (0.4.18)
+msgid "Perguntar sobre a última imagem: depois de descrever uma imagem, faça perguntas sobre ela (por exemplo, a cor de uma roupa) sem descrever tudo de novo. A imagem e a descrição ficam só na memória; parar os modelos não apaga, fechar o NVDA apaga."
+msgstr "Chiedi sull'ultima immagine: dopo aver descritto un'immagine, fai domande su di essa (per esempio, il colore di un capo di abbigliamento) senza descrivere tutto di nuovo. L'immagine e la sua descrizione restano solo in memoria; fermare i modelli non le cancella, chiudere NVDA sì."
+
+msgid "Já estou parando os modelos…"
+msgstr "Sto già fermando i modelli…"
+
+#: globalPlugins/accesscription/plugin.py (0.4.20)
+msgid "Já há uma descrição em andamento. Aguarde ou pare os modelos para cancelar."
+msgstr "Una descrizione è già in corso. Attendi o ferma i modelli per annullare."
+
+#: globalPlugins/accesscription/plugin.py (0.4.20)
+msgid "Já há um ditado sendo processado. Aguarde ou pare os modelos para cancelar."
+msgstr "Una dettatura è già in elaborazione. Attendi o ferma i modelli per annullare."
+
+#: globalPlugins/accesscription/plugin.py (0.4.20)
+msgid "Já há uma tradução em andamento. Aguarde ou pare os modelos para cancelar."
+msgstr "Una traduzione è già in corso. Attendi o ferma i modelli per annullare."
+
+#: globalPlugins/accesscription/plugin.py (0.4.20)
+msgid "Já há uma reescrita em andamento. Aguarde ou pare os modelos para cancelar."
+msgstr "Una riscrittura è già in corso. Attendi o ferma i modelli per annullare."
+
+#: globalPlugins/accesscription/plugin.py (0.4.20)
+msgid "Já há uma pergunta sendo respondida. Aguarde ou pare os modelos para cancelar."
+msgstr "A una domanda si sta già rispondendo. Attendi o ferma i modelli per annullare."
+
+#: globalPlugins/accesscription/plugin.py (0.4.20)
+msgid "Já há uma pergunta sobre a imagem sendo respondida. Aguarde ou pare os modelos para cancelar."
+msgstr "A una domanda sull'immagine si sta già rispondendo. Attendi o ferma i modelli per annullare."
+
+#: globalPlugins/accesscription/plugin.py (0.4.20)
+msgid "A pergunta ditada ainda está sendo transcrita. Aguarde ou pare os modelos para cancelar."
+msgstr "La domanda dettata è ancora in trascrizione. Attendi o ferma i modelli per annullare."
+
+#: globalPlugins/accesscription/plugin.py (0.4.20)
+msgid "Há uma gravação em andamento. Pare a gravação ou pare os modelos para cancelar."
+msgstr "Una registrazione è in corso. Ferma la registrazione o ferma i modelli per annullare."
+
+#: globalPlugins/accesscription/plugin.py (0.4.20)
+msgid "Os modelos estão parando. Aguarde um instante."
+msgstr "I modelli si stanno fermando. Attendi un istante."
+
+#: globalPlugins/accesscription/plugin.py (0.4.20)
+msgid "Uma tarefa por vez: enquanto uma descrição, tradução, reescrita, pergunta ou ditado trabalha, outros comandos de tarefa avisam o que já está em andamento e não enfileiram nem travam. Parar os modelos cancela a tarefa ativa; ajuda, configurações, paleta e histórico continuam disponíveis."
+msgstr "Un'attività alla volta: mentre una descrizione, traduzione, riscrittura, domanda o dettatura lavora, gli altri comandi di attività annunciano ciò che è già in corso e non si mettono in coda né si bloccano. Fermare i modelli annulla l'attività attiva; aiuto, impostazioni, palette e cronologia restano disponibili."
+
+#: globalPlugins/accesscription/plugin.py:721
+msgid "Novidades: a cada atualização, uma janela mostra o que mudou, com o histórico das versões recentes. Dá para reler quando quiser pela paleta, pelo menu Ferramentas ou nas configurações, e desligar nas configurações, grupo Sistema, \"Mostrar novidades ao atualizar\", ou na própria janela."
+msgstr "Novità: a ogni aggiornamento, una finestra mostra che cosa è cambiato, con la cronologia delle versioni recenti. Puoi rileggerle quando vuoi dalla palette, dal menu Strumenti o nelle impostazioni, e disattivarle nelle impostazioni, gruppo Sistema, \"Mostra le novità all'aggiornamento\", oppure nella finestra stessa."
+
+#: globalPlugins/accesscription/plugin.py:2628
+msgid "Lê as novidades das versões recentes do AccessCription"
+msgstr "Legge le novità delle versioni recenti di AccessCription"
+
+#: globalPlugins/accesscription/plugin.py:459
+msgid "&Novidades desta versão"
+msgstr "&Novità di questa versione"
+
+#: globalPlugins/accesscription/plugin.py:612
+msgid "Novidades desta versão"
+msgstr "Novità di questa versione"
+
+#: globalPlugins/accesscription/plugin.py:613
+msgid "Ler o que mudou nas versões recentes do AccessCription."
+msgstr "Leggi che cosa è cambiato nelle versioni recenti di AccessCription."
+
+#: globalPlugins/accesscription/plugin.py:785
+msgid "Não foi possível abrir as novidades. Veja o log do NVDA."
+msgstr "Impossibile aprire le novità. Controlla il log di NVDA."
+
+#: globalPlugins/accesscription/ui/settings.py:319
+msgid "Mostrar novidades ao atualizar"
+msgstr "Mostra le novità all'aggiornamento"
+
+#: globalPlugins/accesscription/ui/settings.py:322
+msgid "&Ler as novidades"
+msgstr "&Leggi le novità"
+
+#: globalPlugins/accesscription/ui/whatsnew_dialog.py:49
+msgid "Novidades"
+msgstr "Novità"
+
+#: globalPlugins/accesscription/ui/whatsnew_dialog.py:28
+msgid "AccessCription — Novidades"
+msgstr "AccessCription — Novità"
+
+#: globalPlugins/accesscription/ui/whatsnew_dialog.py:39
+msgid "Veja o que mudou no AccessCription, da versão mais recente para a mais antiga."
+msgstr "Scopri che cosa è cambiato in AccessCription, dalla versione più recente alla più vecchia."
+
+#: globalPlugins/accesscription/ui/whatsnew_dialog.py:54
+msgid "Não mostrar novidades nas próximas atualizações"
+msgstr "Non mostrare le novità nei prossimi aggiornamenti"
+
+#: globalPlugins/accesscription/core/changelog.py:46
+msgid "Nova janela de novidades: a cada atualização, o AccessCription mostra o que mudou, com o histórico das versões recentes. Dá para reler quando quiser pela paleta, pelo menu Ferramentas ou nas configurações, e desligar nas configurações ou na própria janela."
+msgstr "Nuova finestra delle novità: a ogni aggiornamento, AccessCription mostra che cosa è cambiato, con la cronologia delle versioni recenti. Puoi rileggerle quando vuoi dalla palette, dal menu Strumenti o nelle impostazioni, e disattivarle nelle impostazioni o nella finestra stessa."
+
+#: globalPlugins/accesscription/core/changelog.py:58
+msgid "Uma tarefa por vez: se uma descrição, tradução, reescrita, pergunta ou ditado já estiver trabalhando, outro comando avisa o que está em andamento, sem enfileirar e sem travar."
+msgstr "Un'attività alla volta: se una descrizione, traduzione, riscrittura, domanda o dettatura è già al lavoro, un altro comando segnala che cosa è in corso, senza mettersi in coda e senza bloccarsi."
+
+#: globalPlugins/accesscription/core/changelog.py:63
+msgid "Parar os modelos continua cancelando a tarefa ativa; ajuda, configurações, paleta e histórico continuam disponíveis durante a tarefa."
+msgstr "Arrestare i modelli continua ad annullare l'attività attiva; guida, impostazioni, palette e cronologia restano disponibili durante l'attività."
+
+#: globalPlugins/accesscription/core/changelog.py:73
+msgid "Corrigida a travada ao parar os modelos: o aviso de que os modelos pararam e a memória foi liberada agora chega, e parar não congela mais o NVDA."
+msgstr "Corretto il blocco nell'arresto dei modelli: l'avviso che i modelli si sono arrestati e la memoria è stata liberata ora arriva, e l'arresto non congela più NVDA."
+
+#: globalPlugins/accesscription/core/changelog.py:78
+msgid "Apertar parar de novo durante a parada só avisa que já está parando."
+msgstr "Premere di nuovo Arresta durante l'arresto segnala soltanto che l'arresto è già in corso."
+
+#: globalPlugins/accesscription/core/changelog.py:84
+msgid "Novo comando Perguntar sobre a última imagem: depois de descrever uma imagem, faça perguntas sobre ela, por exemplo a cor de uma roupa, sem descrever tudo de novo."
+msgstr "Nuovo comando Chiedi sull'ultima immagine: dopo aver descritto un'immagine, fai domande su di essa, per esempio sul colore di un capo di abbigliamento, senza descrivere tutto di nuovo."
+
+#: globalPlugins/accesscription/core/changelog.py:89
+msgid "A pergunta pode ser digitada ou ditada por voz, e as perguntas seguintes mantêm o contexto da conversa sobre aquela imagem."
+msgstr "La domanda può essere digitata o dettata a voce, e le domande successive mantengono il contesto della conversazione su quell'immagine."
+
+#: globalPlugins/accesscription/core/changelog.py:93
+msgid "A imagem e a descrição ficam só na memória: parar os modelos não apaga, fechar o NVDA apaga."
+msgstr "L'immagine e la descrizione restano solo in memoria: arrestare i modelli non le cancella, chiudere NVDA sì."
+
+#: globalPlugins/accesscription/core/changelog.py:102
+msgid "Os avisos de conclusão não são mais cortados: depois de ditar ou reescrever, a mensagem de que o texto foi inserido chega inteira."
+msgstr "Gli avvisi di completamento non vengono più interrotti: dopo la dettatura o la riscrittura, il messaggio che il testo è stato inserito arriva per intero."
+
+#: globalPlugins/accesscription/core/changelog.py:107
+msgid "Cancelar a fala em fluxo não silencia mais o NVDA inteiro quando nada foi falado."
+msgstr "Annullare la lettura in streaming non silenzia più tutto NVDA quando non è stato pronunciato nulla."
+
+#: globalPlugins/accesscription/core/changelog.py:116
+msgid "Novo comando Traduzir o último texto falado: traduz a última coisa que o NVDA falou, entre os idiomas de tradução das configurações."
+msgstr "Nuovo comando Traduci l'ultimo testo pronunciato: traduce l'ultima cosa detta da NVDA, tra le lingue di traduzione delle impostazioni."
+
+#: globalPlugins/accesscription/core/changelog.py:121
+msgid "Só o último texto fica guardado, na memória, e a fala do próprio AccessCription não entra nessa captura."
+msgstr "Solo l'ultimo testo viene conservato, in memoria, e la voce di AccessCription non entra in questa cattura."
+
+#: globalPlugins/accesscription/core/changelog.py:130
+msgid "Seis idiomas: a interface, a ajuda, as configurações e os prompts do modelo agora estão em português (Brasil e Portugal), inglês, espanhol, francês, alemão e italiano, seguindo o idioma do NVDA."
+msgstr "Sei lingue: l'interfaccia, la guida, le impostazioni e i prompt del modello sono ora in portoghese (Brasile e Portogallo), inglese, spagnolo, francese, tedesco e italiano, seguendo la lingua di NVDA."
+
+#: globalPlugins/accesscription/core/changelog.py:136
+msgid "Comandos de pontuação falados, estilos de reescrita e rótulos de contexto também foram traduzidos."
+msgstr "Anche i comandi di punteggiatura pronunciati, gli stili di riscrittura e le etichette di contesto sono stati tradotti."
+
+#: globalPlugins/accesscription/core/changelog.py:140
+msgid "Configurações antigas continuam funcionando."
+msgstr "Le impostazioni precedenti continuano a funzionare."
+
+#: globalPlugins/accesscription/core/changelog.py:146
+msgid "O comando Cancelar a tarefa atual foi removido: ele fazia o mesmo que Parar os modelos e liberar memória, que ficou como comando único."
+msgstr "Il comando Annulla l'attività corrente è stato rimosso: faceva la stessa cosa di Arresta i modelli e libera la memoria, che è rimasto come unico comando."
+
+#: globalPlugins/accesscription/core/changelog.py:151
+msgid "Parar os modelos cancela qualquer tarefa ou gravação em andamento e libera a memória; no próximo uso, os modelos acordam sozinhos."
+msgstr "Arrestare i modelli annulla qualsiasi attività o registrazione in corso e libera la memoria; al prossimo utilizzo, i modelli si riavviano da soli."
+
+#: globalPlugins/accesscription/core/changelog.py:161
+msgid "Cancelar agora cancela de verdade: o modelo que está trabalhando é parado e o processador é liberado em segundos, em vez de ficar ocupado até a resposta terminar."
+msgstr "Ora Annulla annulla davvero: il modello al lavoro viene arrestato e il processore viene liberato in pochi secondi, invece di restare occupato finché la risposta non termina."
+
+#: globalPlugins/accesscription/core/changelog.py:166
+msgid "Modelo aquecido e sem tarefa não é fechado ao cancelar."
+msgstr "Un modello già caricato e senza attività in corso non viene chiuso quando annulli."
+
+#: globalPlugins/accesscription/core/changelog.py:172
+msgid "Bipe de progresso: enquanto uma tarefa trabalha, um bipe curto a cada 2 segundos mostra que ela não travou. Tarefas rápidas não bipam e a gravação do ditado nunca bipa."
+msgstr "Segnale acustico di avanzamento: mentre un'attività è al lavoro, un breve segnale acustico ogni 2 secondi indica che non si è bloccata. Le attività rapide non emettono segnali e la registrazione della dettatura non ne emette mai."
+
+#: globalPlugins/accesscription/core/changelog.py:177
+msgid "Dá para desligar o bipe em Configurações, grupo Resultados, Bipar enquanto trabalha."
+msgstr "Puoi disattivare il segnale acustico in Impostazioni, gruppo Risultati, Segnale acustico durante il lavoro."
+
+#: globalPlugins/accesscription/core/changelog.py:181
+msgid "Novo comando Cancelar a tarefa atual, na paleta e como gesto atribuível no gestor de gestos."
+msgstr "Nuovo comando Annulla l'attività corrente, nella palette e come gesto assegnabile nei Gesti di immissione."
+
+#: globalPlugins/accesscription/core/changelog.py:190
+msgid "Novo comando Parar os modelos e liberar memória, na paleta e como gesto atribuível: cancela a tarefa em andamento, fecha os modelos locais e libera a memória."
+msgstr "Nuovo comando Arresta i modelli e libera la memoria, nella palette e come gesto assegnabile: annulla l'attività in corso, chiude i modelli locali e libera la memoria."
+
+#: globalPlugins/accesscription/core/changelog.py:195
+msgid "No próximo uso, os modelos acordam sozinhos."
+msgstr "Al prossimo utilizzo, i modelli si riavviano da soli."
+
+#: globalPlugins/accesscription/core/changelog.py:201
+msgid "Corrigido o Traduzir a seleção dizer que nada estava selecionado: agora a seleção é procurada no foco, no modo de navegação, no objeto do navegador e na posição de revisão."
+msgstr "Corretto il messaggio di Traduci la selezione che diceva che non era selezionato nulla: ora la selezione viene cercata nel focus, nella modalità di navigazione, nell'oggetto navigatore e nella posizione del cursore di controllo."
+
+#: globalPlugins/accesscription/core/changelog.py:206
+msgid "Reescrever e descrever usam a mesma procura de seleção, e o aviso falado redundante no fim da tradução foi removido."
+msgstr "Riscrittura e descrizione usano la stessa ricerca della selezione, e l'avviso vocale ridondante alla fine della traduzione è stato rimosso."
+
+#: globalPlugins/accesscription/core/changelog.py:215
+msgid "Corrigidos os resultados silenciosos: com Falar os resultados ligado, a descrição e as outras tarefas falam o resultado completo ao terminar, mesmo com a fala em fluxo desligada numa configuração antiga."
+msgstr "Corretti i risultati silenziosi: con l'opzione Leggi i risultati a voce attiva, la descrizione e le altre attività leggono il risultato completo al termine, anche con la lettura in streaming disattivata in una configurazione precedente."
+
+#: globalPlugins/accesscription/core/changelog.py:226
+msgid "Descrever a área de transferência agora reconhece também o arquivo de imagem copiado no Explorador, com Ctrl+C sobre a foto, e não só a imagem copiada."
+msgstr "Ora la descrizione degli appunti riconosce anche il file immagine copiato in Esplora file, con Ctrl+C sulla foto, e non solo l'immagine copiata."
+
+#: globalPlugins/accesscription/core/changelog.py:231
+msgid "Arquivo que não é imagem e texto copiado são avisados com clareza, e a janela de resultado respeita a configuração Mostrar janela com o resultado."
+msgstr "I file che non sono immagini e il testo copiato vengono segnalati chiaramente, e la finestra del risultato rispetta l'impostazione Mostra la finestra con il risultato."
+
+#: globalPlugins/accesscription/core/changelog.py:241
+msgid "A tradução obedece melhor ao idioma de destino, em vez de responder no idioma do texto original."
+msgstr "La traduzione rispetta meglio la lingua di destinazione, invece di rispondere nella lingua del testo originale."
+
+#: globalPlugins/accesscription/core/changelog.py:245
+msgid "Novo grupo Resultados nas configurações: falar os resultados, mostrar janela com o resultado e copiar o resultado para a área de transferência."
+msgstr "Nuovo gruppo Risultati nelle impostazioni: Leggi i risultati a voce, Mostra la finestra con il risultato e Copia il risultato negli appunti."
+
+#: globalPlugins/accesscription/core/changelog.py:250
+msgid "Reescrever substitui direto o texto selecionado, sem janela de prévia; se não der para substituir, o resultado vai para a área de transferência."
+msgstr "La riscrittura sostituisce direttamente il testo selezionato, senza finestra di anteprima; se la sostituzione non è possibile, il risultato va negli appunti."
+
+#: globalPlugins/accesscription/core/changelog.py:260
+msgid "Corrigido o ditar e traduzir, que falhava ao usar o modelo automático."
+msgstr "Corretta la funzione dettare e tradurre, che falliva usando il modello automatico."
+
+#: globalPlugins/accesscription/core/changelog.py:264
+msgid "Todos os comandos da paleta viraram gestos atribuíveis no gestor de gestos, incluindo descrever automaticamente, descrever o objeto do navegador, gerenciar modelos e ajuda."
+msgstr "Tutti i comandi della palette sono diventati gesti assegnabili nei Gesti di immissione, inclusi descrivi automaticamente, descrivi l'oggetto navigatore, gestisci i modelli e guida."
+
+#: globalPlugins/accesscription/core/changelog.py:274
+msgid "Tradução local, sem internet: ditar e traduzir, com idioma de destino nas configurações, e traduzir a seleção ou a área de transferência, com origem automática."
+msgstr "Traduzione locale, senza Internet: dettare e tradurre, con la lingua di destinazione nelle impostazioni, e tradurre la selezione o gli appunti, con rilevamento automatico della lingua di origine."
+
+#: globalPlugins/accesscription/core/changelog.py:279
+msgid "Escolha de processamento dos modelos: Automático, Somente processador ou Placa de vídeo, com volta automática para o processador se a placa não funcionar."
+msgstr "Scelta di elaborazione dei modelli: Automatico, Solo processore o Scheda video, con ritorno automatico al processore se la scheda non funziona."
+
+#: globalPlugins/accesscription/core/changelog.py:284
+msgid "As listas de modelos mostram só os instalados, e o botão de testar os modelos ganhou nome claro: Testar modelos agora."
+msgstr "Gli elenchi dei modelli mostrano solo quelli installati, e il pulsante per testare i modelli ha ricevuto un nome chiaro: Testa i modelli ora."
+
+#: globalPlugins/accesscription/core/changelog.py:293
+msgid "Configurações numa categoria única, com os controles avançados organizados em grupos."
+msgstr "Impostazioni in un'unica categoria, con i controlli avanzati organizzati in gruppi."
+
+#: globalPlugins/accesscription/core/changelog.py:297
+msgid "Fotos e imagens da área de transferência são reduzidas para descrever mais rápido; capturas de tela e janela mantêm o tamanho maior para não prejudicar texto pequeno."
+msgstr "Le foto e le immagini negli appunti vengono ridimensionate per una descrizione più rapida; le catture di schermata e di finestra mantengono le dimensioni maggiori per non compromettere il testo piccolo."
+
+#: globalPlugins/accesscription/core/changelog.py:302
+msgid "Prompt de descrição padrão mais enxuto: o nível de detalhe se controla pelo próprio prompt editável."
+msgstr "Prompt di descrizione predefinito più essenziale: il livello di dettaglio si controlla tramite lo stesso prompt modificabile."
+
+#: globalPlugins/accesscription/core/changelog.py:311
+msgid "Configurações drasticamente mais simples: só o essencial na tela principal, com modelos de ditado e de descrição, prompt de descrição editável e idioma do ditado."
+msgstr "Impostazioni drasticamente più semplici: solo l'essenziale nella schermata principale, con i modelli di dettatura e di descrizione, il prompt di descrizione modificabile e la lingua della dettatura."
+
+#: globalPlugins/accesscription/core/changelog.py:316
+msgid "Ajustes técnicos, como núcleos do processador no automático e desligamento dos modelos após 10 minutos ociosos, viraram padrões embutidos no código."
+msgstr "Le regolazioni tecniche, come i core del processore in automatico e l'arresto dei modelli dopo 10 minuti di inattività, sono diventate valori predefiniti integrati nel codice."
+
+#: globalPlugins/accesscription/core/changelog.py:391
+msgid "Versão {version}"
+msgstr "Versione {version}"
+
+msgid "A chave do {name} funciona."
+msgstr "La chiave di {name} funziona."
+
+msgid "A tradução online falhou; usando o modelo local."
+msgstr "La traduzione online non è riuscita; uso il modello locale."
+
+msgid "A tradução online já funciona pelo Microsoft Translator, sem chave e bem rápida, nos comandos de traduzir seleção, área de transferência, último texto falado e ditar e traduzir. Sem internet ou com erro, volta sozinha para o modelo local e avisa."
+msgstr "La traduzione online funziona già tramite Microsoft Translator, senza chiave e molto velocemente, nei comandi per tradurre la selezione, gli appunti, l'ultimo testo pronunciato e dettare e tradurre. Senza internet o in caso di errore, torna automaticamente al modello locale e avvisa."
+
+msgid "AccessCription usa IA que roda neste computador para descrever telas, ditar, traduzir, reescrever e responder perguntas. Com os modelos online ligados nas configurações, as funções que você escolher podem rodar na internet.\n\nAtalho fixo: NVDA+Alt+Espaço abre a paleta. Outros comandos podem receber atalhos em NVDA, Preferências, Gestos de entrada, categoria AccessCription — o addon nunca cria conflitos sozinho.\n\nDitar: o mesmo comando inicia e encerra a gravação. O texto abre para revisão por padrão; você pode escolher inserir direto ou apenas copiar nas configurações.\n\nDitar e traduzir: dite em um idioma e o texto entra já traduzido para o idioma de destino das configurações.\n\nTraduzir: traduz a seleção, a área de transferência ou o último texto falado entre os idiomas escolhidos nas configurações.\n\nReescrever: substitui direto o texto selecionado pelo texto reescrito. Se não der para substituir, o resultado vai para a área de transferência.\n\nPerguntar: conversa com contexto de seleção, área de transferência ou tela, com histórico cifrado.\n\nEnquanto uma tarefa trabalha, um bipe curto a cada 2 segundos mostra que ela não travou; dá para desligar em Configurações, grupo Resultados, \"Bipar enquanto trabalha\". Tarefas rápidas não bipam e a gravação do ditado nunca bipa.\n\nParar os modelos e liberar memória: fecha os modelos locais e libera a memória, cancelando qualquer tarefa ou gravação em andamento, pela paleta ou por um atalho atribuído no gestor de gestos. No próximo uso eles acordam sozinhos.\n\nPrivacidade: com os modelos online desligados, nada sai deste computador; só o download dos modelos usa a internet. O histórico fica cifrado com a sua conta do Windows."
+msgstr "AccessCription usa un'IA che gira su questo computer per descrivere schermate, dettare, tradurre, riscrivere e rispondere a domande. Con i modelli online attivati nelle impostazioni, le funzioni che scegli possono funzionare su internet.\n\nScorciatoia fissa: NVDA+Alt+Spazio apre la tavolozza dei comandi. Altri comandi possono ricevere scorciatoie in NVDA, Preferenze, Gesti di immissione, categoria AccessCription — il componente aggiuntivo non crea mai conflitti da solo.\n\nDettare: lo stesso comando avvia e termina la registrazione. Per impostazione predefinita il testo si apre per la revisione; nelle impostazioni puoi scegliere di inserirlo direttamente o solo copiarlo.\n\nDettare e tradurre: detta in una lingua e il testo viene inserito già tradotto nella lingua di destinazione delle impostazioni.\n\nTradurre: traduce la selezione, gli appunti o l'ultimo testo pronunciato tra le lingue scelte nelle impostazioni.\n\nRiscrivere: sostituisce direttamente il testo selezionato con il testo riscritto. Se non è possibile sostituirlo, il risultato va negli appunti.\n\nChiedere: conversazione con il contesto della selezione, degli appunti o dello schermo, con cronologia cifrata.\n\nMentre un'attività è in corso, un breve segnale acustico ogni 2 secondi mostra che non si è bloccata; puoi disattivarlo in Impostazioni, gruppo Risultati, \"Segnale acustico durante il lavoro\". Le attività rapide non emettono segnali e la registrazione della dettatura non emette mai segnali.\n\nArrestare i modelli e liberare memoria: chiude i modelli locali e libera la memoria, annullando qualsiasi attività o registrazione in corso, dalla tavolozza dei comandi o con una scorciatoia assegnata in Gesti di immissione. Al prossimo utilizzo si riavviano da soli.\n\nPrivacy: con i modelli online disattivati, nulla esce da questo computer; solo il download dei modelli usa internet. La cronologia è cifrata con il tuo account Windows."
+
+msgid "As configurações já trazem as escolhas por função, os modelos da Gemini e do Groq, os campos de chave criptografados neste computador e o botão de testar a chave. Descrição, perguntas e reescrita pela Gemini e ditado pelo Groq chegam nas próximas etapas."
+msgstr "Le impostazioni includono già le scelte per funzione, i modelli di Gemini e Groq, i campi per le chiavi cifrate su questo computer e il pulsante per provare la chiave. Descrizione, domande e riscrittura tramite Gemini e dettatura tramite Groq arriveranno nelle prossime fasi."
+
+msgid "Chave da Gemini:"
+msgstr "Chiave Gemini:"
+
+msgid "Chave do Groq:"
+msgstr "Chiave Groq:"
+
+msgid "Cole a chave primeiro, depois teste."
+msgstr "Incolla prima la chiave, poi provala."
+
+msgid "Descrição e perguntas:"
+msgstr "Descrizione e domande:"
+
+msgid "Desligado, tudo roda neste computador e nada sai daqui. Ligado, cada função abaixo pode rodar online: o ditado pelo Groq, a tradução pelo Microsoft Translator (sem chave) e a descrição, as perguntas, a reescrita e a limpeza do ditado pela Gemini. Só o conteúdo da função escolhida é enviado, e só quando você usa o comando. Sem internet ou com erro online, o AccessCription volta sozinho para o modelo local e avisa. As chaves ficam guardadas criptografadas neste computador, nunca em texto puro."
+msgstr "Disattivato, tutto gira su questo computer e nulla esce da qui. Attivato, ogni funzione qui sotto può funzionare online: la dettatura tramite Groq, la traduzione tramite Microsoft Translator (senza chiave) e la descrizione, le domande, la riscrittura e la pulizia della dettatura tramite Gemini. Viene inviato solo il contenuto della funzione scelta, e solo quando usi il comando. Senza internet o in caso di errore online, AccessCription torna automaticamente al modello locale e avvisa. Le chiavi sono memorizzate cifrate su questo computer, mai in testo semplice."
+
+msgid "Ditado:"
+msgstr "Dettatura:"
+
+msgid "Essa chave não tem o formato esperado. Confira se copiou a chave inteira, sem espaços."
+msgstr "Questa chiave non ha il formato previsto. Controlla di aver copiato l'intera chiave, senza spazi."
+
+msgid "Limpeza do ditado:"
+msgstr "Pulizia della dettatura:"
+
+msgid "Local, a tradução roda neste computador, com o mesmo modelo da descrição. Online, ela usa o Microsoft Translator, sem chave; a escolha fica no grupo Modelos online. Os comandos de ditar e traduzir e de traduzir texto podem receber atalhos em Gestos de entrada."
+msgstr "In locale, la traduzione gira su questo computer, con lo stesso modello della descrizione. Online, usa Microsoft Translator, senza chiave; la scelta si trova nel gruppo Modelli online. I comandi per dettare e tradurre e per tradurre il testo possono ricevere scorciatoie in Gesti di immissione."
+
+msgid "Modelo da Gemini:"
+msgstr "Modello Gemini:"
+
+msgid "Modelo do Groq (ditado):"
+msgstr "Modello Groq (dettatura):"
+
+msgid "Modelos online"
+msgstr "Modelli online"
+
+msgid "Modelos online: desligados por padrão. Ligando em Configurações, grupo Modelos online, cada função pode rodar local ou online: ditado pelo Groq, tradução pelo Microsoft Translator sem chave, descrição, perguntas, reescrita e limpeza pela Gemini. Só o conteúdo da função escolhida sai do computador, e só quando você usa o comando; sem internet ou com erro, volta sozinho para o modelo local e avisa. As chaves ficam criptografadas neste computador."
+msgstr "Modelli online: disattivati per impostazione predefinita. Attivandoli in Impostazioni, gruppo Modelli online, ogni funzione può funzionare in locale o online: dettatura tramite Groq, traduzione tramite Microsoft Translator senza chiave, descrizione, domande, riscrittura e pulizia tramite Gemini. Solo il contenuto della funzione scelta esce dal computer, e solo quando usi il comando; senza internet o in caso di errore, torna automaticamente al modello locale e avvisa. Le chiavi sono cifrate su questo computer."
+
+msgid "Neste computador (local)"
+msgstr "Su questo computer (locale)"
+
+msgid "Não deu para falar com o provedor agora. Confira a internet e teste de novo."
+msgstr "Non è stato possibile contattare il fornitore ora. Controlla la connessione internet e riprova."
+
+msgid "O provedor recusou essa chave. Confira se ela está certa e ativa na sua conta."
+msgstr "Il fornitore ha rifiutato questa chiave. Controlla che sia corretta e attiva sul tuo account."
+
+msgid "Online (Gemini)"
+msgstr "Online (Gemini)"
+
+msgid "Online (Groq)"
+msgstr "Online (Groq)"
+
+msgid "Online (Microsoft Translator, sem chave)"
+msgstr "Online (Microsoft Translator, senza chiave)"
+
+msgid "Permitir modelos online"
+msgstr "Consenti modelli online"
+
+msgid "Reescrita:"
+msgstr "Riscrittura:"
+
+msgid "Testar chave"
+msgstr "Prova la chiave"
+
+msgid "Testar chave da &Gemini"
+msgstr "Prova la chiave &Gemini"
+
+msgid "Testar chave do &Groq"
+msgstr "Prova la chiave &Groq"
+
+msgid "Traduzir o texto copiado."
+msgstr "Traduce il testo copiato."
+
+msgid "Traduzir o texto selecionado."
+msgstr "Traduce il testo selezionato."
+
+msgid "Traduzir o último texto falado pelo NVDA."
+msgstr "Traduce l'ultimo testo pronunciato da NVDA."
+
+msgid "Tradução:"
+msgstr "Traduzione:"
+
+msgid "Versão 1.0.0: o AccessCription chega à primeira versão estável, com modelos online opcionais. Desligados por padrão, tudo continua rodando neste computador; ligando em Configurações, grupo Modelos online, cada função pode rodar local ou online."
+msgstr "Versione 1.0.0: AccessCription arriva alla prima versione stabile, con modelli online opzionali. Disattivati per impostazione predefinita, tutto continua a girare su questo computer; attivandoli in Impostazioni, gruppo Modelli online, ogni funzione può funzionare in locale o online."
+
+msgid "A chave foi aceita, mas o provedor respondeu que a cota ou o limite de uso foi atingido. Espere um pouco ou confira os limites da sua conta."
+msgstr "La chiave è stata accettata, ma il fornitore ha risposto che è stata raggiunta la quota o il limite di utilizzo. Aspetta un po’ o controlla i limiti del tuo account."
+
+msgid "Correção do teste de chave da Gemini: as chaves novas do Google AI Studio, que começam com AQ., agora são aceitas, junto com as antigas que começam com AIza. Se o provedor responder que a cota ou o limite de uso foi atingido, a mensagem agora diz isso com clareza."
+msgstr "Corretta la verifica della chiave Gemini: le nuove chiavi di Google AI Studio, che iniziano con AQ., ora sono accettate, insieme alle vecchie che iniziano con AIza. Se il fornitore risponde che è stata raggiunta la quota o il limite di utilizzo, il messaggio ora lo dice chiaramente."
+
+msgid "Algumas configurações do AccessCription não puderam ser salvas. O restante foi aplicado normalmente. Detalhes foram registrados no log do complemento."
+msgstr "Alcune impostazioni di AccessCription non sono state salvate. Il resto è stato applicato normalmente. I dettagli sono stati scritti nel registro del componente aggiuntivo."
+
+msgid "Correção ao aplicar as configurações: salvar não pode mais travar nem derrubar o NVDA. Cada etapa é protegida e registrada no log, as chaves e o prompt são gravados em segundo plano, e se algo falhar aparece um aviso claro. Chaves antigas que não abrem neste computador são preservadas em vez de apagadas ao salvar."
+msgstr "Correzione nell'applicare le impostazioni: il salvataggio non può più bloccare né far cadere NVDA. Ogni passaggio è protetto e registrato, chiavi e prompt vengono scritti in background, e se qualcosa va storto appare un avviso chiaro. Le vecchie chiavi che non si aprono su questo computer vengono conservate invece di essere cancellate al salvataggio."
+
+#: globalPlugins/accesscription/plugin.py
+msgid "A chave do Groq foi recusada ou não está configurada; usando o modelo local."
+msgstr "La chiave Groq è stata rifiutata o non è configurata; uso il modello locale."
+
+#: globalPlugins/accesscription/plugin.py
+msgid "O Groq atingiu o limite de uso; usando o modelo local."
+msgstr "Groq ha raggiunto il limite di utilizzo; uso il modello locale."
+
+#: globalPlugins/accesscription/plugin.py
+msgid "A gravação é longa demais para o Groq; usando o modelo local."
+msgstr "La registrazione è troppo lunga per Groq; uso il modello locale."
+
+#: globalPlugins/accesscription/plugin.py
+msgid "O Groq demorou demais para responder; usando o modelo local."
+msgstr "Groq ha impiegato troppo tempo a rispondere; uso il modello locale."
+
+#: globalPlugins/accesscription/plugin.py
+msgid "Sem conexão com o Groq; usando o modelo local."
+msgstr "Nessuna connessione a Groq; uso il modello locale."
+
+#: globalPlugins/accesscription/plugin.py
+msgid "O ditado online falhou; usando o modelo local."
+msgstr "La dettatura online non è riuscita; uso il modello locale."
+
+#: globalPlugins/accesscription/plugin.py
+msgid "Ditado online pelo Groq: ligando os modelos online e escolhendo Online (Groq) para o ditado nas configurações, a gravação é transcrita pelo Whisper do Groq, rápido e preciso, respeitando o idioma do ditado e o vocabulário. Vale também para ditar e traduzir e para ditar a pergunta sobre a imagem. A limpeza do ditado continua local por enquanto."
+msgstr "Dettatura online tramite Groq: attivando i modelli online e scegliendo Online (Groq) per la dettatura nelle impostazioni, la registrazione viene trascritta dal Whisper di Groq, veloce e preciso, rispettando la lingua di dettatura e il vocabolario. Vale anche per detta e traduci e per dettare la domanda sull'immagine. La pulizia della dettatura resta locale per ora."
+
+#: globalPlugins/accesscription/plugin.py
+msgid "Se o Groq falhar, chave recusada, limite de uso, sem internet ou gravação longa demais, o AccessCription avisa o motivo e transcreve com o modelo local, sem perder a gravação."
+msgstr "Se Groq fallisce, chiave rifiutata, limite di utilizzo, niente internet o registrazione troppo lunga, AccessCription dice il motivo e trascrive con il modello locale, senza perdere la registrazione."
+
+msgid "Correção da pontuação do ditado: o Whisper agora recebe uma frase de exemplo pontuada e com maiúsculas no idioma do ditado, junto com o seu vocabulário, para o ditado online pelo Groq, e o local também, voltar com pontuação e maiúsculas mesmo com a limpeza desligada."
+msgstr "Correzione della punteggiatura della dettatura: Whisper ora riceve una frase di esempio punteggiata e con le maiuscole nella lingua della dettatura, insieme al tuo vocabolario, così la dettatura online tramite Groq, e anche quella locale, torna con punteggiatura e maiuscole anche con la pulizia disattivata."
+
+#: globalPlugins/accesscription/core/changelog.py
+msgid "Pontuação do ditado reforçada: o exemplo que orienta o Whisper ficou mais longo e variado, com vírgulas, perguntas e exclamações, para ele esquecer menos a pontuação em frases longas, no Groq e no modelo local. Se mesmo assim uma frase longa voltar sem pontuação nenhuma, o AccessCription aplica o mínimo, maiúscula inicial e ponto final, sem inventar vírgulas no meio."
+msgstr "Punteggiatura della dettatura rafforzata: l'esempio che guida Whisper ora è più lungo e vario, con virgole, domande ed esclamazioni, così dimentica meno spesso la punteggiatura nelle frasi lunghe, tramite Groq e con il modello locale. Se una frase lunga torna comunque senza alcuna punteggiatura, AccessCription applica il minimo, maiuscola iniziale e punto finale, senza inventare virgole nel mezzo."
+
+msgid "E-mails e sites ditados agora saem juntinhos e em minúsculas: fale \"tadeu ponto junior arroba gmail ponto com\" ou dite o endereço corrido, que o AccessCription reconhece o padrão, junta os pedaços e coloca o arroba antes do provedor conhecido. Vale também para sites com www e telefones celulares ditados em grupos; frases normais com a palavra ponto não mudam."
+msgstr "E-mail e siti dettati ora escono uniti e in minuscolo: di' \"mario punto rossi chiocciola gmail punto com\" oppure detta l'indirizzo tutto d'un fiato, e AccessCription riconosce il modello, unisce i pezzi e mette la chiocciola prima del provider conosciuto. Vale anche per i siti con www e i cellulari dettati a gruppi; le frasi normali con la parola punto non cambiano."
+
+msgid "A chave do Groq foi recusada ou não está configurada; a limpeza foi feita no modelo local."
+msgstr "La chiave Groq è stata rifiutata o non è configurata; la pulizia è stata fatta con il modello locale."
+
+msgid "A limpeza online falhou; usando o modelo local."
+msgstr "La pulizia online è fallita; uso del modello locale."
+
+msgid "Casual"
+msgstr "Casual"
+
+msgid "Como falado (só corrigir)"
+msgstr "Come parlato (solo correggere)"
+
+msgid "Descontraído"
+msgstr "Rilassato"
+
+msgid "Desligado, tudo roda neste computador e nada sai daqui. Ligado, cada função abaixo pode rodar online: o ditado pelo Groq, a tradução pelo Microsoft Translator (sem chave), a descrição, as perguntas e a reescrita pela Gemini e a limpeza e o estilo do ditado pelo Groq, com a mesma chave do ditado. Só o conteúdo da função escolhida é enviado, e só quando você usa o comando. Sem internet ou com erro online, o AccessCription volta sozinho para o modelo local e avisa. As chaves ficam guardadas criptografadas neste computador, nunca em texto puro."
+msgstr "Disattivato, tutto funziona su questo computer e niente ne esce. Attivato, ogni funzione qui sotto può funzionare online: la dettatura tramite Groq, la traduzione tramite Microsoft Translator (senza chiave), la descrizione, le domande e la riscrittura tramite Gemini, e la pulizia e lo stile della dettatura tramite Groq, con la stessa chiave della dettatura. Viene inviato solo il contenuto della funzione scelta, e solo quando usi il comando. Senza internet o con un errore online, AccessCription torna da solo al modello locale e avvisa. Le chiavi sono conservate cifrate su questo computer, mai in testo chiaro."
+
+msgid "Estilo do ditado (limpeza online):"
+msgstr "Stile della dettatura (pulizia online):"
+
+msgid "Formal"
+msgstr "Formale"
+
+msgid "Modelo do Groq (limpeza e estilo):"
+msgstr "Modello Groq (pulizia e stile):"
+
+msgid "Modelos online: desligados por padrão. Ligando em Configurações, grupo Modelos online, cada função pode rodar local ou online: ditado e limpeza e estilo do ditado pelo Groq, tradução pelo Microsoft Translator sem chave, descrição, perguntas e reescrita pela Gemini. Só o conteúdo da função escolhida sai do computador, e só quando você usa o comando; sem internet ou com erro, volta sozinho para o modelo local e avisa. As chaves ficam criptografadas neste computador."
+msgstr "Modelli online: disattivati per impostazione predefinita. Attivandoli nelle Impostazioni, gruppo Modelli online, ogni funzione può funzionare in locale o online: dettatura e pulizia e stile della dettatura tramite Groq, traduzione tramite Microsoft Translator senza chiave, descrizione, domande e riscrittura tramite Gemini. Solo il contenuto della funzione scelta lascia il computer, e solo quando usi il comando; senza internet o in caso di errore, torna da solo al modello locale e avvisa. Le chiavi restano cifrate su questo computer."
+
+msgid "O Groq atingiu o limite de uso; a limpeza foi feita no modelo local."
+msgstr "Groq ha raggiunto il limite di utilizzo; la pulizia è stata fatta con il modello locale."
+
+msgid "O Groq demorou demais para responder; a limpeza foi feita no modelo local."
+msgstr "Groq ha impiegato troppo tempo a rispondere; la pulizia è stata fatta con il modello locale."
+
+msgid "O estilo vale para a limpeza online pelo Groq: além de corrigir pontuação e palavras claramente transcritas erradas, o texto sai no tom escolhido. Escolher um estilo diferente de Como falado já liga a limpeza online, mesmo com a limpeza desligada acima. No modelo local, o estilo é ignorado."
+msgstr "Lo stile vale per la pulizia online tramite Groq: oltre a correggere punteggiatura e parole chiaramente trascritte male, il testo esce nel tono scelto. Scegliere uno stile diverso da Come parlato attiva già la pulizia online, anche con la pulizia disattivata sopra. Con il modello locale, lo stile viene ignorato."
+
+msgid "Sem conexão com o Groq; a limpeza foi feita no modelo local."
+msgstr "Nessuna connessione a Groq; la pulizia è stata fatta con il modello locale."
+
+msgid "Técnico"
+msgstr "Tecnico"
+
+msgid "Limpeza e estilo do ditado pelo Groq: ligando os modelos online e escolhendo Online (Groq) para a limpeza do ditado, o texto ditado é corrigido por um modelo de texto do Groq, com a mesma chave do ditado, arrumando pontuação e palavras claramente transcritas erradas. Nas configurações do ditado dá para escolher o estilo da escrita: como falado, casual, formal, técnico ou descontraído. Se o Groq falhar, a limpeza volta para o modelo local e avisa, sem perder o ditado."
+msgstr "Pulizia e stile della dettatura tramite Groq: con i modelli online attivati e Online (Groq) scelto per la pulizia della dettatura, il testo dettato viene corretto da un modello di testo Groq, con la stessa chiave della dettatura, sistemando punteggiatura e parole chiaramente trascritte male. Nelle impostazioni della dettatura puoi scegliere lo stile di scrittura: come parlato, casual, formale, tecnico o rilassato. Se Groq fallisce, la pulizia torna al modello locale e avvisa, senza perdere la dettatura."
+
+#: 1.0.8
+msgid "O modelo de limpeza escolhido não está disponível na sua conta do Groq; a limpeza foi feita no modelo local. Escolha outro modelo nas configurações, no grupo Modelos online."
+msgstr "Il modello di pulizia scelto non è disponibile nel tuo account Groq; la pulizia è stata fatta con il modello locale. Scegli un altro modello nelle impostazioni, gruppo Modelli online."
+
+#: 1.0.8
+msgid "O modelo de ditado escolhido não está disponível na sua conta do Groq; usando o modelo local. Escolha outro modelo nas configurações, no grupo Modelos online."
+msgstr "Il modello di dettatura scelto non è disponibile nel tuo account Groq; viene usato il modello locale. Scegli un altro modello nelle impostazioni, gruppo Modelli online."
+
+#: 1.0.8
+msgid "A transcrição pode ter cortado no meio. Confira o texto ditado."
+msgstr "La trascrizione potrebbe essersi interrotta a metà. Controlla il testo dettato."
+
+#: 1.0.8
+msgid "O modelo de limpeza escolhido não está disponível na sua conta do Groq; a limpeza foi feita com outro modelo do Groq. Escolha outro modelo nas configurações, no grupo Modelos online."
+msgstr "Il modello di pulizia scelto non è disponibile nel tuo account Groq; la pulizia è stata fatta con un altro modello Groq. Scegli un altro modello nelle impostazioni, gruppo Modelli online."
+
+#: 1.0.8
+msgid "Apague o campo da chave e salve para remover a chave guardada. O botão de testar confere o formato e faz uma consulta leve ao provedor, sem enviar texto seu. Com a chave do Groq, a lista de modelos de limpeza passa a mostrar só os modelos que a sua conta alcança."
+msgstr "Cancella il campo della chiave e salva per rimuovere la chiave salvata. Il pulsante di prova controlla il formato e fa una richiesta leggera al provider, senza inviare il tuo testo. Con la chiave Groq, l'elenco dei modelli di pulizia mostra solo i modelli raggiungibili dal tuo account."
+
+#: 1.0.8
+msgid "Rodada de correções do ditado: a limpeza online pelo Groq usa um modelo disponível na conta gratuita e a lista nas configurações mostra os modelos que a sua chave alcança; e-mails, sites e telefones ditados saem mais certinhos, sem www colado onde não deve; o modelo automático escolhe o melhor modelo instalado e nunca bloqueia o ditado online; os avisos de erro são falados depois que o texto é inserido, sem corte; e ditados longos são transcritos em pedaços, sem truncar no meio."
+msgstr "Serie di correzioni della dettatura: la pulizia online tramite Groq usa un modello disponibile nell'account gratuito e l'elenco nelle impostazioni mostra i modelli raggiungibili dalla tua chiave; e-mail, siti e numeri di telefono dettati escono più correttamente, senza www incollato dove non deve; il modello automatico sceglie il miglior modello installato e non blocca mai la dettatura online; gli avvisi di errore vengono detti dopo l'inserimento del testo, senza essere tagliati; e le dettature lunghe vengono trascritte a pezzi, senza troncarle a metà."
+
+msgid "&Reescrever"
+msgstr "&Riscrivi"
+
+msgid "A chave do Groq foi recusada ou não está configurada; a reescrita foi feita no modelo local."
+msgstr "La chiave Groq è stata rifiutata o non è configurata; la riscrittura è stata fatta con il modello locale."
+
+msgid "A limpeza só corrige: sem limpeza, somente pontuação ou limpeza completa, que também corrige palavras claramente transcritas erradas. Para mudar o tom do texto, use Reescrever e escolha o modo na janela que abre: corrigir, formal, casual, resumida, detalhada, técnica, descontraída ou instrução livre."
+msgstr "La pulizia corregge soltanto: nessuna pulizia, solo punteggiatura o pulizia completa, che corregge anche le parole chiaramente trascritte male. Per cambiare il tono del testo, usa Riscrivi e scegli il modo nella finestra che si apre: correggi, formale, casual, riassunta, dettagliata, tecnica, rilassata o istruzione libera."
+
+msgid "A reescrita online falhou; usando o modelo local."
+msgstr "La riscrittura online non è riuscita; uso il modello locale."
+
+msgid "Como reescrever:"
+msgstr "Come riscrivere:"
+
+msgid "Desligado, tudo roda neste computador e nada sai daqui. Ligado, cada função abaixo pode rodar online: o ditado pelo Groq, a tradução pelo Microsoft Translator (sem chave), a descrição e as perguntas pela Gemini e a limpeza do ditado e a reescrita pelo Groq, com a mesma chave do ditado. Só o conteúdo da função escolhida é enviado, e só quando você usa o comando. Sem internet ou com erro online, o AccessCription volta sozinho para o modelo local e avisa. As chaves ficam guardadas criptografadas neste computador, nunca em texto puro."
+msgstr "Disattivato, tutto funziona su questo computer e niente ne esce. Attivato, ogni funzione qui sotto può funzionare online: dettatura tramite Groq, traduzione tramite Microsoft Translator (senza chiave), descrizione e domande tramite Gemini e pulizia della dettatura e riscrittura tramite Groq, con la stessa chiave della dettatura. Viene inviato solo il contenuto della funzione scelta, e solo quando usi il comando. Senza internet o con un errore online, AccessCription torna da solo al modello locale e avvisa. Le chiavi restano crittografate su questo computer, mai in testo chiaro."
+
+msgid "Instrução livre"
+msgstr "Istruzione libera"
+
+msgid "Instrução livre (só para o modo Instrução livre):"
+msgstr "Istruzione libera (solo per il modo Istruzione libera):"
+
+msgid "Modelo do Groq (limpeza e reescrita):"
+msgstr "Modello Groq (pulizia e riscrittura):"
+
+msgid "Modelos online: desligados por padrão. Ligando em Configurações, grupo Modelos online, cada função pode rodar local ou online: ditado, limpeza do ditado e reescrita pelo Groq, tradução pelo Microsoft Translator sem chave, descrição e perguntas pela Gemini. Só o conteúdo da função escolhida sai do computador, e só quando você usa o comando; sem internet ou com erro, volta sozinho para o modelo local e avisa. As chaves ficam criptografadas neste computador."
+msgstr "Modelli online: disattivati per impostazione predefinita. Attivandoli nelle Impostazioni, gruppo Modelli online, ogni funzione può funzionare in locale o online: dettatura, pulizia della dettatura e riscrittura tramite Groq, traduzione tramite Microsoft Translator senza chiave, descrizione e domande tramite Gemini. Solo il contenuto della funzione scelta lascia il computer, e solo quando usi il comando; senza internet o con un errore, torna da solo al modello locale e avvisa. Le chiavi restano crittografate su questo computer."
+
+msgid "Modo de reescrita"
+msgstr "Modo di riscrittura"
+
+msgid "O Groq atingiu o limite de uso; a reescrita foi feita no modelo local."
+msgstr "Groq ha raggiunto il limite di uso; la riscrittura è stata fatta con il modello locale."
+
+msgid "O Groq demorou demais para responder; a reescrita foi feita no modelo local."
+msgstr "Groq ha impiegato troppo tempo a rispondere; la riscrittura è stata fatta con il modello locale."
+
+msgid "O estilo saiu do ditado e foi para a reescrita: a limpeza do ditado agora só corrige, com modelo forte do Groq e sem preâmbulo conversador na resposta. Reescrever abre antes uma janela de modos: corrigir, formal, casual, resumida, detalhada, técnica, descontraída ou instrução livre, online pelo Groq ou local."
+msgstr "Lo stile è uscito dalla dettatura ed è passato alla riscrittura: la pulizia della dettatura ora corregge soltanto, con un modello Groq forte e senza preambolo loquace nella risposta. Riscrivere apre prima una finestra di modi: correggi, formale, casual, riassunta, dettagliata, tecnica, rilassata o istruzione libera, online tramite Groq o in locale."
+
+msgid "O modelo de reescrita escolhido não está disponível na sua conta do Groq; a reescrita foi feita com outro modelo do Groq. Escolha outro modelo nas configurações, no grupo Modelos online."
+msgstr "Il modello di riscrittura scelto non è disponibile sul tuo account Groq; la riscrittura è stata fatta con un altro modello Groq. Scegli un altro modello nelle Impostazioni, gruppo Modelli online."
+
+msgid "O modelo de reescrita escolhido não está disponível na sua conta do Groq; a reescrita foi feita no modelo local. Escolha outro modelo nas configurações, no grupo Modelos online."
+msgstr "Il modello di riscrittura scelto non è disponibile sul tuo account Groq; la riscrittura è stata fatta con il modello locale. Scegli un altro modello nelle Impostazioni, gruppo Modelli online."
+
+msgid "Sem conexão com o Groq; a reescrita foi feita no modelo local."
+msgstr "Nessuna connessione a Groq; la riscrittura è stata fatta con il modello locale."
+
+msgid "Setas escolhem o modo; Enter reescreve; Esc cancela."
+msgstr "Le frecce scelgono il modo; Invio riscrive; Esc annulla."
+
+msgid "A janela de modos de reescrita já está aberta."
+msgstr "La finestra dei modi di riscrittura è già aperta."
+
+msgid "Não foi possível abrir os modos de reescrita. Veja o log do NVDA."
+msgstr "Impossibile aprire i modi di riscrittura. Controlla il registro di NVDA."
+
+msgid "Corrigido o congelamento ao abrir a janela de modos de reescrita: ela abre sem travar o NVDA, Esc cancela limpo e, se algo der errado, o erro é falado."
+msgstr "Corretto il blocco all'apertura della finestra dei modi di riscrittura: si apre senza bloccare NVDA, Esc annulla pulito e, se qualcosa va storto, l'errore viene annunciato."
+
+msgid "Descrição e perguntas sobre a imagem agora podem rodar online pela Gemini: ligando os modelos online e escolhendo Online (Gemini) para descrição e perguntas, com a sua chave guardada, a descrição da tela ou da imagem e as perguntas sobre a última imagem são feitas pela Gemini, com o mesmo prompt editável e o mesmo idioma de antes. Sem internet, com erro ou com a cota atingida, volta sozinho para o modelo local e avisa."
+msgstr "Descrizione e domande sull'immagine ora possono funzionare online tramite Gemini: attiva i modelli online e scegli Online (Gemini) per descrizione e domande, con la tua chiave salvata, e la descrizione dello schermo o dell'immagine e le domande sull'ultima immagine sono fatte da Gemini, con lo stesso prompt modificabile e la stessa lingua di prima. Senza internet, con un errore o con la quota raggiunta, torna da solo al modello locale e avvisa."
+
+msgid "Os modelos da Gemini e do Groq para limpeza e reescrita não são mais escolhidos nas configurações: o AccessCription usa um modelo fixo que funciona, e se ele não estiver disponível na conta, tenta outro automaticamente e avisa, sem mandar escolher modelo."
+msgstr "Il modello Gemini e quello Groq per pulizia e riscrittura non si scelgono più nelle impostazioni: AccessCription usa un modello fisso che funziona, e se non è disponibile sull'account, ne prova un altro automaticamente e avvisa, senza mandarti a scegliere un modello."
+
+msgid "A chave da Gemini foi recusada ou não está configurada; usando o modelo local."
+msgstr "La chiave Gemini è stata rifiutata o non è configurata; uso il modello locale."
+
+msgid "O modelo da Gemini não está disponível na sua conta; usando o modelo local."
+msgstr "Il modello Gemini non è disponibile sul tuo account; uso il modello locale."
+
+msgid "A Gemini atingiu o limite de uso; usando o modelo local."
+msgstr "Gemini ha raggiunto il limite di utilizzo; uso il modello locale."
+
+msgid "A Gemini demorou demais para responder; usando o modelo local."
+msgstr "Gemini ha impiegato troppo tempo a rispondere; uso il modello locale."
+
+msgid "Sem conexão com a Gemini; usando o modelo local."
+msgstr "Nessuna connessione a Gemini; uso il modello locale."
+
+msgid "O modelo de limpeza não está disponível na sua conta do Groq; a limpeza foi feita no modelo local."
+msgstr "Il modello di pulizia non è disponibile sul tuo account Groq; la pulizia è stata fatta con il modello locale."
+
+msgid "O modelo de reescrita não está disponível na sua conta do Groq; a reescrita foi feita no modelo local."
+msgstr "Il modello di riscrittura non è disponibile sul tuo account Groq; la riscrittura è stata fatta con il modello locale."
+
+msgid "A descrição online falhou; usando o modelo local."
+msgstr "La descrizione online non è riuscita; uso il modello locale."
+
+msgid "A pergunta online falhou; usando o modelo local."
+msgstr "La domanda online non è riuscita; uso il modello locale."
+
+msgid "O modelo de limpeza não está disponível na sua conta do Groq; a limpeza foi feita com outro modelo do Groq."
+msgstr "Il modello di pulizia non è disponibile sul tuo account Groq; la pulizia è stata fatta con un altro modello Groq."
+
+msgid "O modelo de reescrita não está disponível na sua conta do Groq; a reescrita foi feita com outro modelo do Groq."
+msgstr "Il modello di riscrittura non è disponibile sul tuo account Groq; la riscrittura è stata fatta con un altro modello Groq."
+
+msgid "Apague o campo da chave e salve para remover a chave guardada. O botão de testar confere o formato e faz uma consulta leve ao provedor, sem enviar texto seu. Os modelos da Gemini e do Groq para limpeza e reescrita são escolhidos automaticamente pelo AccessCription."
+msgstr "Cancella il campo della chiave e salva per rimuovere la chiave salvata. Il pulsante di prova controlla il formato e fa una richiesta leggera al fornitore, senza inviare il tuo testo. Il modello Gemini e quello Groq per pulizia e riscrittura sono scelti automaticamente da AccessCription."
+
+msgid "O modelo padrão da Gemini não está disponível na sua conta; foi usado outro modelo da Gemini."
+msgstr "Il modello Gemini predefinito non è disponibile sul tuo account; è stato usato un altro modello Gemini."
+
+msgid "Corrigida a descrição online pela Gemini: o Google aposentou o modelo usado antes para usuários novos, então o AccessCription agora usa o modelo atual indicado pelo Google e, se ele também não estiver disponível na conta, tenta outro modelo da Gemini automaticamente e avisa, antes de voltar para o modelo local."
+msgstr "Corretta la descrizione online tramite Gemini: Google ha ritirato il modello usato prima per i nuovi utenti, quindi AccessCription ora usa il modello attuale indicato da Google e, se anche questo non è disponibile sull'account, prova automaticamente un altro modello Gemini e lo segnala, prima di tornare al modello locale."
+
+#: globalPlugins/accesscription/ui/image_ask_dialog.py
+msgid "Perguntas e respostas"
+msgstr "Domande e risposte"
+
+#: globalPlugins/accesscription/ui/image_ask_dialog.py
+msgid "Perguntas e respostas:"
+msgstr "Domande e risposte:"
+
+#: globalPlugins/accesscription/ui/image_ask_dialog.py
+msgid "Enter envia a pergunta e a janela continua aberta; Shift+Enter cria uma nova linha; Esc fecha."
+msgstr "Invio invia la domanda e la finestra resta aperta; Maiusc+Invio crea una nuova riga; Esc chiude."
+
+#: globalPlugins/accesscription/ui/image_ask_dialog.py
+msgid "Você: {question}"
+msgstr "Tu: {question}"
+
+#: globalPlugins/accesscription/ui/image_ask_dialog.py
+msgid "Resposta: {answer}"
+msgstr "Risposta: {answer}"
+
+#: globalPlugins/accesscription/ui/image_ask_dialog.py
+msgid "A janela de Perguntar sobre a última imagem agora continua aberta: Enter envia a pergunta, a resposta entra no histórico de perguntas e respostas dentro da própria janela para reler, o campo fica limpo para a próxima pergunta e só Esc ou o botão Fechar fecha. Se der erro, ele aparece no histórico e é falado sem fechar a janela."
+msgstr "La finestra Chiedi sull'ultima immagine ora resta aperta: Invio invia la domanda, la risposta entra nella cronologia di domande e risposte dentro la finestra stessa per rileggerla, il campo viene pulito per la domanda successiva e solo Esc o il pulsante Chiudi la chiude. Se c'è un errore, compare nella cronologia e viene annunciato senza chiudere la finestra."
+
+#: globalPlugins/accesscription/core/changelog.py (1.3.1)
+msgid "Ao perguntar sobre a última imagem, nenhuma janela extra abre mais ao dar Enter: o NVDA apenas diz \"Perguntando…\" e a resposta entra no histórico da própria janela, sem janela de resultado por cima."
+msgstr "Chiedendo sull'ultima immagine, con Invio non si apre più nessuna finestra extra: NVDA dice solo «Domanda in corso…» e la risposta entra nella cronologia della stessa finestra, senza finestra dei risultati sopra."
+
+#: globalPlugins/accesscription/core/changelog.py (1.4.0)
+msgid "O histórico da janela de Perguntar sobre a última imagem virou uma lista: cada pergunta e cada resposta é um item com o texto completo, para ler com as setas para cima e para baixo sem precisar dar Enter. O botão Copiar conversa copia perguntas e respostas inteiras."
+msgstr "La cronologia della finestra Chiedi sull'ultima immagine è ora un elenco: ogni domanda e ogni risposta è una voce con il testo completo, da leggere con le frecce su e giù senza premere Invio. Il pulsante Copia conversazione copia domande e risposte per intero."
+
+#: globalPlugins/accesscription/core/changelog.py (1.4.0)
+msgid "O vocabulário do ditado já vem com uma listinha inicial de nomes próprios (ditado, AccessCription, NVDA, Laís, Freight Fate e outros) para o reconhecimento não trocar essas palavras. Para editar, abra as configurações, grupo Ditado, campo Vocabulário do ditado, e separe os termos por vírgula; o que você já tinha digitado continua como estava."
+msgstr "Il vocabolario della dettatura contiene già un breve elenco iniziale di nomi propri (ditado, AccessCription, NVDA, Laís, Freight Fate e altri) così il riconoscimento non sostituisce più queste parole. Per modificarlo, apri le impostazioni, gruppo Dettatura, campo Vocabolario della dettatura, e separa i termini con virgole; quanto avevi già scritto resta com'era."
+
+#: globalPlugins/accesscription/ui/image_ask_dialog.py
+msgid "Descrição, perguntas e respostas:"
+msgstr "Descrizione, domande e risposte:"
+
+#: globalPlugins/accesscription/ui/image_ask_dialog.py
+msgid "Descrição, perguntas e respostas"
+msgstr "Descrizione, domande e risposte"
+
+#: globalPlugins/accesscription/ui/image_ask_dialog.py
+msgid "Descrição: {description}"
+msgstr "Descrizione: {description}"
+
+#: globalPlugins/accesscription/core/changelog.py (1.4.1)
+msgid "Na janela de Perguntar sobre a última imagem, a descrição inicial agora é o primeiro item da lista do histórico, com o texto completo para reler com as setas antes das perguntas e respostas, e o botão Copiar conversa copia a descrição junto."
+msgstr "Nella finestra Chiedi sull'ultima immagine, la descrizione iniziale ora è la prima voce dell'elenco della cronologia, con il testo completo da rileggere con le frecce prima delle domande e delle risposte, e il pulsante Copia conversazione copia anche la descrizione."
+
+#: globalPlugins/accesscription/ui/settings.py (1.5.0)
+msgid "Tentativas online em erro temporário:"
+msgstr "Tentativi online in caso di errore temporaneo:"
+
+#: globalPlugins/accesscription/ui/settings.py (1.5.0)
+msgid "Se o provedor online estiver sobrecarregado ou a conexão cair, a chamada é repetida esse número de vezes, esperando 5 segundos entre cada uma, antes de voltar para o modelo local. Zero volta para o local na hora. Chave recusada, limite de uso e modelo indisponível não são repetidos."
+msgstr "Se il fornitore online è sovraccarico o la connessione cade, la chiamata viene ripetuta questo numero di volte, aspettando 5 secondi tra un tentativo e l'altro, prima di tornare al modello locale. Zero torna al locale subito. Una chiave rifiutata, il limite di utilizzo e un modello non disponibile non vengono mai ripetuti."
+
+#: globalPlugins/accesscription/core/changelog.py (1.5.0)
+msgid "Quando o provedor online está sobrecarregado ou a conexão cai, a chamada online agora é repetida antes de voltar para o modelo local: em Configurações, grupo Modelos online, o campo Tentativas online em erro temporário escolhe quantas vezes repetir (de 0 a 5, padrão 2), esperando 5 segundos entre cada uma. Vale para descrição e perguntas (Gemini), ditado, limpeza e reescrita (Groq) e tradução online. Chave recusada, limite de uso e modelo indisponível não são repetidos, e parar os modelos cancela também durante a espera."
+msgstr "Quando il fornitore online è sovraccarico o la connessione cade, la chiamata online ora viene ripetuta prima di tornare al modello locale: in Impostazioni, gruppo Modelli online, il campo Tentativi online in caso di errore temporaneo sceglie quante volte ripetere (da 0 a 5, predefinito 2), aspettando 5 secondi tra un tentativo e l'altro. Vale per descrizione e domande (Gemini), dettatura, pulizia e riscrittura (Groq) e traduzione online. Una chiave rifiutata, il limite di utilizzo e un modello non disponibile non vengono mai ripetuti, e fermare i modelli annulla anche durante l'attesa."
+
+#: globalPlugins/accesscription/plugin.py (1.6.0)
+msgid "Nenhum áudio detectado."
+msgstr "Nessun audio rilevato."
+
+#: globalPlugins/accesscription/plugin.py (1.6.0)
+msgid "Não foi possível desligar a cortina de tela para capturar a tela. Desligue a cortina de tela e tente de novo."
+msgstr "Non è stato possibile disattivare la tenda dello schermo per catturare lo schermo. Disattiva la tenda dello schermo e riprova."
+
+#: globalPlugins/accesscription/plugin.py (1.6.0)
+msgid "A tela foi capturada, mas não foi possível religar a cortina de tela. Religue a cortina de tela manualmente."
+msgstr "Lo schermo è stato catturato, ma non è stato possibile riattivare la tenda dello schermo. Riattiva la tenda dello schermo manualmente."
+
+#: globalPlugins/accesscription/plugin.py (1.6.0)
+msgid "Ditar em silêncio agora avisa \"Nenhum áudio detectado.\" e não insere nada, no ditado, no ditar e traduzir e ao ditar a pergunta sobre a imagem. Fala baixinho de verdade continua transcrevendo."
+msgstr "Dettare in silenzio ora annuncia \"Nessun audio rilevato.\" e non inserisce nulla, nella dettatura, in detta e traduci e dettando la domanda sull'immagine. La voce bassa vera continua a essere trascritta."
+
+#: globalPlugins/accesscription/plugin.py (1.6.0)
+msgid "Descrever a tela, uma janela ou o foco funciona com a cortina de tela do NVDA ligada: ela é desligada só para a captura e religada imediatamente depois, exatamente como estava, temporária ou permanente, sem configuração para mexer. Se não der para desligar a cortina com segurança, o AccessCription avisa em vez de descrever uma tela preta."
+msgstr "Descrivere lo schermo, una finestra o il focus funziona con la tenda dello schermo di NVDA attiva: viene sollevata solo per la cattura e ripristinata subito dopo, esattamente com'era, temporanea o permanente, senza impostazioni da cambiare. Se la tenda non può essere sollevata in sicurezza, AccessCription avvisa invece di descrivere uno schermo nero."
